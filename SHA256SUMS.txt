@@ -1,0 +1,3 @@
+6c31e2d695f3079b964b9bffce2d95141c5115ccf195d9540e9ec0ddc82b2bea  bin/scripts/lib/real_brands_vi_config.luau
+c5ef34c8ff5e22ed89a706162f351f29bf9c7e1e80dcd56d96c992ad68a4e7ad  bin/scripts/real_brands_vi.luau
+9502091689a49066fd5720fc8bf5b3fc7d8630c0953ff2badac7c1dcb21ad4e7  Real-Brands-VI-v1.0.0.zip
