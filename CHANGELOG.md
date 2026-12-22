@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.7.0] - 2026-12-22
+- **Full vehicle names on the map and in prompts** ("Dinka Enduro" is now "Honda XL250"): 382 names.
+- **Desert Eagle .50 AE** for the Fairview Kalinga .50 and its special versions, and real names for 22 more guns.
+- Corrected 37 older names after checking them against published comparisons, for example Sultan (Lexus IS 300), Aleutian (Expedition), '95 Cheetah (F512 M), Moreland 850 (Remington 870) and Nipper (Bersa Thunder 380).
+- New option `vehicle_info_names` for the vehicle information pages, off by default.
+
 ## [1.6.0] - 2026-12-22
 - **15 clothing textures:** Supreme, Nike, Adidas, Louis Vuitton, Gucci, Salvatore Ferragamo, Versace, Florida tees and Miami Marlins fabric. 124 textures in total.
 

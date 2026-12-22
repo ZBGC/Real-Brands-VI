@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Brands VI v1.6.0. Add -IncludeRadio for the experimental radio stations.
+# Install.ps1 - Installs Real Brands VI v1.7.0. Add -IncludeRadio for the experimental radio stations.
 [CmdletBinding()]
 param([string]$RunnerDir, [switch]$IncludeRadio)
 $ErrorActionPreference = 'Stop'
@@ -65,7 +65,7 @@ if (-not $target) {
     if (-not $target) { throw 'Could not find vise_core.dll and plugins\vise-luau.asi in that folder. Install VISE 0.9.5+ first.' }
 }
 
-Write-Host "Installing Real Brands VI v1.6.0 (282 Labels + 124 textures: badges, ammo, jerseys and streetwear) into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Brands VI v1.7.0 (740 names + 124 textures: badges, ammo, jerseys and streetwear) into: $target" -ForegroundColor Cyan
 
 # 1. Install Luau scripts
 $scriptsDir = Join-Path $target 'scripts'
@@ -130,4 +130,4 @@ if (Test-Path -LiteralPath $oldMod) {
     Write-Host 'NOTE: mods\RealBrands_BySFXenzo.asi was detected. Rename it to .asi.disabled or remove it so it cannot crash.' -ForegroundColor Yellow
 }
 
-Write-Host 'Done! Start GTA VI and check vise.log for "[RealBrandsVI] v1.6.0 (full mode) loaded: 282 brand/model label(s) overridden".' -ForegroundColor Green
+Write-Host 'Done! Start GTA VI and check vise.log for "[RealBrandsVI] v1.7.0 (full mode) loaded: 740 brand/model label(s) overridden".' -ForegroundColor Green
