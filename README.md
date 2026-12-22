@@ -21,7 +21,10 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 
 ---
 
-## Included Categories (116 Slots Default — Fits Comfortably Under VISE's 512 Global Limit)
+## Included Categories (`compact_hud_only = true` — 149 Slots Default!)
+
+**Compact HUD Mode (`Config.compact_hud_only = true`, ON by default)** uses the 1 primary HUD `joaat` hash per car make (saving 74 slots) and skips 14 redundant long-form gun shop suffixes — freeing enough global VISE slots to run **ALL 45 Car Makes + ALL 46 Iconic Real Car Models + ALL 10 Firearm Makes + ALL 31 Core Firearms simultaneously** alongside the entire **Real Florida Overhaul** (`505 / 512` suite slots)!
+*(Running standalone without Real South Florida? Set `Config.compact_hud_only = false` to also enable the 74 secondary mod-shop make duplicates + 14 long-form firearm strings = 237 slots.)*
 
 All categories can be toggled or edited in `scripts\lib\real_brands_vi_config.luau`:
 
@@ -33,17 +36,16 @@ Rebrands **every vehicle HUD & shop manufacturer name** in the game:
 - **Japanese & Korean:** Karin → **Toyota**, Annis → **Nissan**, Dinka / Zirconium → **Honda**, Emperor → **Lexus**, Fathom → **Infiniti**, Maibatsu → **Mitsubishi**, Bollokan → **Hyundai**, Cheval → **Holden**
 - **Motorcycles:** Western → **Harley-Davidson**, Nagasaki → **Kawasaki**, Shitzu → **Suzuki**, Principe → **Ducati**
 
-### 2. Firearm Manufacturers — `weapon_makes = true` (10 Brands · 20 Hashes)
+### 2. Iconic Real Car Models — `car_models_iconic = true` (46 Models · 47 Hashes — NOW ON BY DEFAULT!)
+Unlocked simultaneously with Compact HUD Mode: **Camry, '19 Charger, '07 Charger, Police Charger, Mustang, Mustang GT, Mustang Mach 1, '65 Mustang, '95 F50, '96 Diablo, Crown Victoria, '98 Crown Victoria, 911 (992), '88 911, Escalade ESV, Suburban LTZ, Police Suburban, Camaro ZL1 Convertible, Corvette, Corvette C8, Viper, Challenger SRT Demon, Urus, Huracan, SF90 Stradale, G-Class, AMG E63, Range Rover Sport, Cullinan, F-450 Super Duty, Explorer, Model S, Civic, M2, X5 M, RS5, A4, Taycan, Senna, Divo, Navigator L, Ram 1500, Ram 3500, Durango, 300C, H2**!
+
+### 3. Firearm Manufacturers — `weapon_makes = true` (10 Brands · 20 Hashes)
 - Klose → **Glock** · Girardi → **Beretta** · Duke → **Colt** · Vom Feuer → **Heckler & Koch** · Kozlov → **Kalashnikov** · Hawk & Little → **Smith & Wesson** · Fortune & Son → **Mossberg** · Shrewsbury → **Remington** · Scorpio → **Taurus** · Zhang Wu → **Norinco**
 
-### 3. Real Firearm Models — `weapon_models = true` (45 Models · 51 Hashes)
+### 4. Real Firearm Models — `weapon_models = true` (31 Core Weapon-Wheel Models · 37 Hashes)
 - **Pistols & Revolvers:** Glock 17, Glock 17 MOS, Beretta 92FS, Beretta M9A3, Colt 1911, Colt Python .357, Smith & Wesson .38 / Model 29, Taurus 856 .38 / Raging Bull, Axon Taser
-- **SMGs & Rifles:** HK MP5, HK MP5K, HK G36, FN P90, FN SCAR-L, FN M249 SAW, Zastava M92, Norinco Type 79, Colt M4A1 5.56, AK-47, AK-74M, Smith & Wesson M&P15
-- **Shotguns & Snipers:** Mossberg 500, Mossberg 590, Mossberg Patriot, Remington 870, Remington 700, Remington MSR, Beretta 1301, Beretta A300, Beretta 686, Saiga-12
-
-### 4. Opt-In Iconic Car Models — `car_models_iconic = false` (46 Models · 47 Hashes)
-Disabled by default so players running the entire **Real Miami Suite** (`Real-South-Florida` + `Real-Apps-VI` + `Real-Brands-VI`) stay comfortably under VISE's shared 512-slot `text_override` cap (`476 / 512`).
-Running standalone (or don't need `weapon_models`)? Open `scripts\lib\real_brands_vi_config.luau` and set `car_models_iconic = true` to unlock **Camry, Charger, Mustang GT, '95 F50, '96 Diablo, Crown Victoria, 911 (992), Escalade ESV, Suburban LTZ, Camaro ZL1, Corvette C8, Viper, Challenger SRT Demon, Urus, Huracan, SF90 Stradale, G-Class, AMG E63, Range Rover Sport, Cullinan, F-150 Raptor, Model S, GT-R, Civic, M2, X5 M, RS5, Taycan, Senna, Divo, Ram 1500, Durango, 300C**, and more!
+- **SMGs & Rifles:** HK MP5, HK MP5K, HK G36, Zastava M92, Norinco Type 79, Colt M4A1 5.56, AK-47, AK-74M, Smith & Wesson M&P15
+- **Shotguns & Snipers:** Mossberg 500, Mossberg 590, Mossberg Patriot, Remington 870, Remington 870 Sawed-Off, Remington 700, Remington MSR, Beretta 1301, Beretta A300, Beretta 686, Saiga-12
 
 ---
 
@@ -58,7 +60,7 @@ Running standalone (or don't need `weapon_models`)? Open `scripts\lib\real_brand
 2. If you previously installed `mods\RealBrands_BySFXenzo.asi`, **remove or rename it to `RealBrands_BySFXenzo.asi.disabled`** so it does not conflict or crash.
 3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA).
    - *Manual install:* copy `bin\scripts\real_brands_vi.luau` and `bin\scripts\lib\real_brands_vi_config.luau` into `<runner>\scripts\`.
-4. Launch GTA VI — verify `[RealBrandsVI] v1.0.1 loaded: 116 brand label(s) overridden (0 failed)` in `vise.log`.
+4. Launch GTA VI — verify `[RealBrandsVI] v1.1.0 (compact HUD mode) loaded: 149 brand/model label(s) overridden (0 failed)` in `vise.log`.
 
 ---
 
