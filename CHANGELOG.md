@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.5.0] - 2026-12-22
+- **+40 Extra Verified Real Car Models (`282` Total Crash-Free Labels!) + Wave 2 Miami Sports Jersey Collection (`109` Total Native `.dgtex` Overrides!):**
+  - **40 Extra Verified GTA VI 1.0.2.1 Car Models (`car_models_expanded = true`, 45 hashes):** *F-150 Raptor, Bronco, Ram 2500, Tundra, Wrangler, 718 Cayman, Macan, AE86 Trueno, Impreza WRX, Eclipse, Civic Type R FK8, Firebird, Chevelle SS, F8 Tributo, California, Zerouno, GLS-Class, Dawn, Vanquish, Victor, Infiniti Q45, Seville, Suburban, Range Rover, Crew Chief 715, Rezvani Tank, Meyers Manx, Golf MK1, YZ450F, V-Rod, Express Van, Econoline, Astro Van, Caravan, NPR Box Truck, Freightliner, International, Unmarked Crown Victoria, Sienna, Falcon*.
+  - **10 New Wearable Wave 2 Miami Sports Jerseys & Tees (`mods\textures\real-brands\jerseys\`):** **Miami Marlins** jersey chest/sleeves + baseball crest, **Miami Dolphins** official jersey wordmark & NFL jock tag, **Miami Heat** basketball shorts flame + basketball graphic tee, **Inter Miami CF #10 Messi** kit decals + heron medallion tee, **University of Miami ("The U" — Miami Hurricanes)** tee, **Harley-Davidson Miami FL** biker jacket, and **I DON'T FOLLOW Instagram** tee!
+  - Native texture replacement ensures sports jerseys stay strictly in athletic/arena stores & sports NPCs (zero non-athletic clothing store clutter!).
+
 ## [1.4.0] - 2026-12-21
 - **Zero-Overflow Dual-Store Architecture — Full 237-Label Mode Unlocked by Default!**
   - Switched text overrides to VISE's dedicated **`VISE::_SET_TEXT_LABEL`** store (with automatic seamless fallback to `vise.gameui.text_override`) and updated `Install.ps1` to automatically configure `text_label_max_overrides = 1024` and `text_label_store_kib = 1024` in `vise.ini`.
