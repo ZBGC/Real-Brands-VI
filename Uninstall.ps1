@@ -21,4 +21,9 @@ foreach ($rel in @('scripts\real_brands_vi.luau', 'scripts\lib\real_brands_vi_co
         Write-Host "Removed $p"
     }
 }
+$badgesDir = Join-Path $target 'mods\textures\real-brands'
+if (Test-Path -LiteralPath $badgesDir) {
+    Remove-Item -LiteralPath $badgesDir -Recurse -Force
+    Write-Host "Removed $badgesDir"
+}
 Write-Host 'Uninstall complete.' -ForegroundColor Green

@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.2.0] - 2026-12-21
+- **NEW Real 3D Car Grill, Hood & Trunk Badges Add-On (`82` original `.dgtex` overrides across 16 brands — uses `0` VISE text slots!):**
+  - Replaces physical in-game vehicle badges in `ttdb_vehicles.ttpf` non-destructively via `vise-textures.asi` (`mods\textures\real-brands\badges\<brand>\`):
+    - **Ford** (23), **Dodge/Ram** (11), **Chevrolet & Corvette** (8), **Cadillac** (6), **Lamborghini** (5), **Porsche** (4), **Mitsubishi** (4), **Buick** (4), **Ferrari** (3), **Honda** (3), **BMW & BMW M** (2), **Toyota** (2), **Land Rover** (2), **Audi R8**, **Jaguar**, **Kawasaki**, **Ducati**, **Hummer**.
+  - Updated `Install.ps1` / `Uninstall.ps1` to install/remove `mods\textures\real-brands\badges\` and auto-configure the VODKA `data\ttdb` junction.
+
 ## [1.1.0] - 2026-12-21
 - **Compact HUD Mode (`Config.compact_hud_only = true`, ON by default) — Unlocks 46 Iconic Real Car Models Simultaneously!**
   - Uses the 1 primary HUD `joaat` hash per car make (`45` slots instead of `119`) and splits 14 redundant long-form gun shop-suffix descriptions into `weapon_models_long` — freeing **88 VISE slots** so **`car_models_iconic = true`** (*Camry, Charger, Mustang GT, Corvette C8, Urus, Escalade ESV, Suburban LTZ, 911 (992), G-Class, AMG E63, Model S, Huracan, SF90 Stradale, Challenger SRT Demon, Civic, M2, X5 M, RS5, Taycan, Senna, Divo, Ram 1500, Durango, 300C, H2*, etc. — **46 models / 47 hashes**) runs **ON by default** alongside all 45 car makes, 10 firearm brands, 31 core firearms (**149 slots total**), AND the entire **Real Florida Overhaul** safely under VISE's 512 global cap!

@@ -1,6 +1,8 @@
-# Real Brands VI (Crash-Free VISE Luau Mod)
+# Real Brands VI (Crash-Free VISE Luau Mod + 82 Real 3D Car Grill/Trunk Badges)
 
-**Full-length, crash-free real-world vehicle & firearm brands for GTA VI (1.0.2.1) powered by VISE 0.9.5+'s native `vise.gameui.text_override`.**
+![Real 3D Car Badges Preview](docs/badges_preview.png)
+
+**Full-length, crash-free real-world vehicle makes, 46 iconic car models, firearm brands, AND 82 original 3D car grill/hood/trunk emblem `.dgtex` overrides for GTA VI (1.0.2.1) via VISE 0.9.5+.**
 
 Part of the **Real Miami Suite**:
 - [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(crash-free map, HUD & airport place names)*
@@ -47,20 +49,37 @@ Unlocked simultaneously with Compact HUD Mode: **Camry, '19 Charger, '07 Charger
 - **SMGs & Rifles:** HK MP5, HK MP5K, HK G36, Zastava M92, Norinco Type 79, Colt M4A1 5.56, AK-47, AK-74M, Smith & Wesson M&P15
 - **Shotguns & Snipers:** Mossberg 500, Mossberg 590, Mossberg Patriot, Remington 870, Remington 870 Sawed-Off, Remington 700, Remington MSR, Beretta 1301, Beretta A300, Beretta 686, Saiga-12
 
+### 5. Real 3D Car Grill, Hood & Trunk Badges — `mods\textures\real-brands\badges\` (82 `.dgtex` Overrides · 0 Text Slots!)
+Non-destructive `vise-textures.asi` overrides replacing physical 3D vehicle manufacturer emblems across **16 real-world brands** (zero `.rpf`/`.ttpf` edits, zero VISE text slots used, organized into modular per-brand folders):
+- **Ford** *(23 badges — classic Blue Oval + Mustang 5.0L Supercharged, Transit, F-150, F-450 Super Duty, Bronco, Expedition, Ford Motor Company)*
+- **Dodge / Ram** *(11 badges — crimson metallic Ram Head shield + Ram 2500, HEMI, ProMaster, Rebel 4x4, Dodge 4x4)*
+- **Chevrolet & Corvette** *(8 badges — metallic Gold, Red SS & Blackout Bowties, K5 Blazer, S-10, Corvette C8 & classic crossed flags)*
+- **Cadillac** *(6 badges — heraldic Cadillac crest, V-Series, DeVille)*
+- **Lamborghini** *(5 badges — black & gold charging bull shield + Diablo, Huracan, Urus)*
+- **Porsche** *(4 badges — Stuttgart gold/red/black crest + script)*
+- **Mitsubishi** *(4 badges — crimson Three-Diamond emblem + wordmark)*
+- **Buick** *(4 badges — Tri-Shield roundels & emblems)*
+- **Ferrari** *(3 badges — Modena yellow Scuderia stallion shield + F50 & Pininfarina)*
+- **Honda** *(3 badges — Type R Red H, Blackout H, Honda Civic Si)*
+- **BMW** *(2 badges — classic blue/white BMW roundel + authentic BMW M tri-color stripes)*
+- **Toyota** *(2 badges — chrome/black triple-oval + Toyota Crown 4.3 V8)*
+- **Land Rover** *(2 badges — British Racing Green oval + Land Rover Sport)*
+- **Audi** *(1 badge — chrome Four Rings + R8)* · **Jaguar** *(XE SV)* · **Kawasaki** · **Ducati** *(Panigale V4)* · **Hummer**
+
 ---
 
 ## Requirements
 - GTA VI build **1.0.2.1** (story mode / offline only)
-- **VISE 0.9.5 or newer** (`vise_core.dll` + `plugins\vise-luau.asi`) on **VODKA**, **larp**, or **VIctory**
+- **VISE 0.9.5 or newer** (`vise_core.dll`, `plugins\vise-luau.asi`, `plugins\vise-textures.asi`) on **VODKA**, **larp**, or **VIctory**
 
 ---
 
 ## Installation
 1. Close the game.
 2. If you previously installed `mods\RealBrands_BySFXenzo.asi`, **remove or rename it to `RealBrands_BySFXenzo.asi.disabled`** so it does not conflict or crash.
-3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA).
-   - *Manual install:* copy `bin\scripts\real_brands_vi.luau` and `bin\scripts\lib\real_brands_vi_config.luau` into `<runner>\scripts\`.
-4. Launch GTA VI — verify `[RealBrandsVI] v1.1.0 (compact HUD mode) loaded: 149 brand/model label(s) overridden (0 failed)` in `vise.log`.
+3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA, installs both Luau scripts and all 82 `.dgtex` car badges, and verifies the `data\ttdb` junction).
+   - *Want text-only without 3D badges?* Delete `mods\textures\real-brands\badges\`, or delete any individual brand subfolder inside it.
+4. Launch GTA VI — verify `[RealBrandsVI] v1.2.0 (compact HUD mode) loaded: 149 brand/model label(s) overridden (0 failed)` in `vise.log`.
 
 ---
 
