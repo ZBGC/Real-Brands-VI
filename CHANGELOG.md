@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.6.0] - 2026-12-22
+- **15 clothing textures:** Supreme, Nike, Adidas, Louis Vuitton, Gucci, Salvatore Ferragamo, Versace, Florida tees and Miami Marlins fabric. 124 textures in total.
+
 ## [1.5.2] - 2026-12-22
 - **Fix: crash while loading.** Real Miami Radio, bundled since v1.5.1, is now off by default. On game build 1.0.2.1 the game crashed about a second after the five stations were added, and loaded normally with only the radio turned off.
 - Installing this version turns off a radio script left by v1.5.1 and keeps your music files.

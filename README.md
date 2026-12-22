@@ -1,16 +1,17 @@
-# Real Brands VI v1.5.2 (282 Real Brands and Models + 109 `.dgtex` Badges, Ammo and Jerseys)
+# Real Brands VI v1.6.0 (282 Real Brands and Models + 124 Badge, Ammo, Jersey and Streetwear Textures)
 
+![Real streetwear](docs/streetwear_v160_preview.png)
 ![Real 3D Car Badges Preview](docs/badges_preview.png)
 ![Miami Sports Jerseys & Real Ammo Boxes Preview](docs/jerseys_ammo_preview.png)
 ![Wave 2 Miami Sports Jerseys Preview](docs/jerseys_wave2_preview.png)
 
-**Full-length, crash-free real-world vehicle makes (119 hashes), 86 real car models, 55 firearm brands/models (`282` total labels via `VISE::_SET_TEXT_LABEL`), `109` native `.dgtex` overrides (82 3D car grill/trunk badges + Chevrolet tachometer gauge cluster + 8 real firearm ammo boxes + 18 wearable Miami Heat / Miami Dolphins / Miami Marlins / Inter Miami CF / UM Hurricanes / Florida Gators jerseys & tees) for GTA VI (1.0.2.1) via VISE 0.9.5+.**
+**Full-length, crash-free real-world vehicle makes (119 hashes), 86 real car models, 55 firearm brands/models (`282` total labels via `VISE::_SET_TEXT_LABEL`), `124` native `.dgtex` overrides (82 3D car grill/trunk badges + Chevrolet tachometer gauge cluster + 8 real firearm ammo boxes + 18 wearable Miami Heat / Miami Dolphins / Miami Marlins / Inter Miami CF / UM Hurricanes / Florida Gators jerseys & tees) for GTA VI (1.0.2.1) via VISE 0.9.5+.**
 
 Part of the **Real Miami Suite**:
-- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(312 crash-free places/roads in 10 languages + 10 native `.dgtex` map blips)*
-- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(859 real highway signs, real police cars, Florida plates, Metrorail and 98 world signs)*
+- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(517 real names on the map, logo pins and The Wharf)*
+- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(1,879 real road signs, 121 police and civic car decals, billboards and Florida plates)*
 - [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(100% phone home screen in 10 languages + 48 native `.dgtex` icons, in-app & Miami wallpapers)*
-- **Real-Brands-VI** *(this repo — 282 car/model/firearm labels + 109 `.dgtex` badges, ammo & Miami sports jerseys)*
+- **Real-Brands-VI** *(this repo — 282 car/model/firearm labels + 124 `.dgtex` badges, ammo, jerseys & streetwear)*
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
 
 ---
@@ -61,9 +62,9 @@ To try it anyway, run this in the extracted folder: `Install.bat -IncludeRadio`.
 ## Installation
 1. Close the game.
 2. If you previously installed `mods\RealBrands_BySFXenzo.asi`, **remove or rename it to `RealBrands_BySFXenzo.asi.disabled`** so it does not conflict or crash.
-3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA, installs the script and all 109 `.dgtex` badges, ammo boxes & Miami jerseys, and verifies the `data\ttdb` junction).
-   - *Want modular control?* Delete any subfolder inside `mods\textures\real-brands\` (`badges\`, `ammo\`, `jerseys\`, or any individual car brand folder).
-4. Launch GTA VI. `vise.log` shows a `[RealBrandsVI] v1.5.2` line with 282 labels.
+3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA, installs the script and all 124 `.dgtex` badges, ammo boxes, jerseys and streetwear, and verifies the `data\ttdb` junction).
+   - *Want modular control?* Delete any subfolder inside `mods\textures\real-brands\` (`badges\`, `ammo\`, `jerseys\`, `streetwear\`, or any individual car brand folder).
+4. Launch GTA VI. `vise.log` shows a `[RealBrandsVI] v1.6.0` line with 282 labels.
 
 ---
 
