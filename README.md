@@ -1,15 +1,17 @@
-# Real Brands VI (Crash-Free HUD Brands + 99 `.dgtex`: 3D Car Badges, Ammo Boxes & Miami Sports Jerseys)
+# Real Brands VI v1.5.1 (282 Crash-Free Brands/Models + 109 `.dgtex` Badges/Ammo/Jerseys + 5 Real Miami Radio Stations!)
 
 ![Real 3D Car Badges Preview](docs/badges_preview.png)
 ![Miami Sports Jerseys & Real Ammo Boxes Preview](docs/jerseys_ammo_preview.png)
+![Wave 2 Miami Sports Jerseys Preview](docs/jerseys_wave2_preview.png)
+![Real Miami Radio Stations Preview](docs/radio_preview.png)
 
-**Full-length, crash-free real-world vehicle makes, 46 iconic car models, firearm brands, AND 99 original `.dgtex` overrides (82 3D car grill/trunk badges + Chevrolet tachometer gauge cluster + 8 real firearm ammo boxes + 8 wearable Miami Heat / Miami Dolphins jerseys, Florida tees & Rolex watch dial) for GTA VI (1.0.2.1) via VISE 0.9.5+.**
+**Full-length, crash-free real-world vehicle makes (119 hashes), 86 real car models, 55 firearm brands/models (`282` total labels via `VISE::_SET_TEXT_LABEL`), `109` native `.dgtex` overrides (82 3D car grill/trunk badges + Chevrolet tachometer gauge cluster + 8 real firearm ammo boxes + 18 wearable Miami Heat / Miami Dolphins / Miami Marlins / Inter Miami CF / UM Hurricanes / Florida Gators jerseys & tees), AND 5 native Miami radio wheel stations (Power 96, Y100 Miami, 99 JAMZ, El Zol 106.7, Miami Vice 80s FM) for GTA VI (1.0.2.1) via VISE 0.9.5+.**
 
 Part of the **Real Miami Suite**:
-- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(crash-free map, HUD, airport names + 10 custom Miami map blips)*
-- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(88 original 3D world signage, Florida plates, police/EMS & Metrorail `.dgtex` overrides)*
-- [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(100% phone home screen: 18 real apps, in-app branding & Miami wallpapers)*
-- **Real-Brands-VI** *(this repo — crash-free car/firearm brands + 99 `.dgtex` badges, ammo & Miami sports jerseys)*
+- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(312 crash-free places/roads in 10 languages + 10 native `.dgtex` map blips)*
+- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(98 original 3D world signage, Florida plates, police seals & Metrorail `.dgtex` overrides)*
+- [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(100% phone home screen in 10 languages + 48 native `.dgtex` icons, in-app & Miami wallpapers)*
+- **Real-Brands-VI** *(this repo — 282 car/model/firearm labels + 109 `.dgtex` badges, ammo & Miami sports jerseys + 5 Real Miami Radio stations)*
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
 
 ---
@@ -40,8 +42,13 @@ Rebrands **every vehicle HUD & shop manufacturer name** in the game:
 - **Japanese & Korean:** Karin → **Toyota**, Annis → **Nissan**, Dinka / Zirconium → **Honda**, Emperor → **Lexus**, Fathom → **Infiniti**, Maibatsu → **Mitsubishi**, Bollokan → **Hyundai**, Cheval → **Holden**
 - **Motorcycles:** Western → **Harley-Davidson**, Nagasaki → **Kawasaki**, Shitzu → **Suzuki**, Principe → **Ducati**
 
-### 2. Iconic Real Car Models — `car_models_iconic = true` (46 Models · 47 Hashes — NOW ON BY DEFAULT!)
-Unlocked simultaneously with Compact HUD Mode: **Camry, '19 Charger, '07 Charger, Police Charger, Mustang, Mustang GT, Mustang Mach 1, '65 Mustang, '95 F50, '96 Diablo, Crown Victoria, '98 Crown Victoria, 911 (992), '88 911, Escalade ESV, Suburban LTZ, Police Suburban, Camaro ZL1 Convertible, Corvette, Corvette C8, Viper, Challenger SRT Demon, Urus, Huracan, SF90 Stradale, G-Class, AMG E63, Range Rover Sport, Cullinan, F-450 Super Duty, Explorer, Model S, Civic, M2, X5 M, RS5, A4, Taycan, Senna, Divo, Navigator L, Ram 1500, Ram 3500, Durango, 300C, H2**!
+### 2. Iconic & Expanded Real Car Models — `car_models_iconic = true` + `car_models_expanded = true` (86 Models · 92 Hashes!)
+- **46 Iconic Models:** Camry, '19/'07/Police Charger, Mustang/GT/Mach 1/'65, '95 F50, '96 Diablo, Crown Victoria, 911 (992)/'88, Escalade ESV, Suburban LTZ/Police, Camaro ZL1 Conv., Corvette/C8, Viper, Challenger SRT Demon, Urus, Huracan, SF90 Stradale, G-Class, AMG E63, Range Rover Sport, Cullinan, F-450 Super Duty, Explorer, Model S, Civic, M2, X5 M, RS5, A4, Taycan, Senna, Divo, Navigator L, Ram 1500/3500, Durango, 300C, H2
+- **40 Expanded Models (v1.5.0):** F-150 Raptor, Bronco, Ram 2500, Tundra, Wrangler, 718 Cayman, Macan, AE86 Trueno, Impreza WRX, Eclipse, Civic Type R FK8, Firebird, Chevelle SS, F8 Tributo, California, Zerouno, GLS-Class, Dawn, Vanquish, Victor, Infiniti Q45, Seville, Suburban, Range Rover, Crew Chief 715, Rezvani Tank, Meyers Manx, Golf MK1, YZ450F, V-Rod, Express Van, Econoline, Astro Van, Caravan, NPR Box Truck, Freightliner, International, Unmarked Crown Victoria, Sienna, Falcon
+
+### 3. Real Miami Radio (Bundled in v1.5.1 — 5 Native Miami Radio Stations!)
+- Registers **Power 96 (96.5 FM)**, **Y100 Miami (100.7 FM)**, **99 JAMZ (99.1 FM)**, **El Zol 106.7 FM**, and **Miami Vice 80s FM (88.4 FM)** right onto GTA VI's native radio wheel (`0` text slots, `0` `picture_bind` slots!).
+- Drop your own `.wav` tracks (or `.mp3`/`.ogg`/`.flac` with `ffmpeg`) into `<VODKA>\scripts\real_miami_radio\stations\<station>\` and double-click **`Sync-Radio-Tracks.bat`**!
 
 ### 3. Firearm Manufacturers — `weapon_makes = true` (10 Brands · 20 Hashes)
 - Klose → **Glock** · Girardi → **Beretta** · Duke → **Colt** · Vom Feuer → **Heckler & Koch** · Kozlov → **Kalashnikov** · Hawk & Little → **Smith & Wesson** · Fortune & Son → **Mossberg** · Shrewsbury → **Remington** · Scorpio → **Taurus** · Zhang Wu → **Norinco**

@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.5.1] - 2026-12-22
+- **Bundled Real Miami Radio Stations Right Inside Real Brands VI:**
+  - Adds **5 iconic Miami radio stations** onto GTA VI's native radio wheel via `vise.gameui.radio.station_add` + `tile_set`: **Power 96 (96.5 FM)**, **Y100 Miami (100.7 FM)**, **99 JAMZ (99.1 FM)**, **El Zol 106.7 FM**, and **Miami Vice 80s FM (88.4 FM)** with official logo tiles, built-in FM station-ID bumpers, and drop-in `.wav` music folders (`Sync-Radio-Tracks.bat`).
+  - Zero extra text-override slots and zero `picture_bind` slots used!
+
 ## [1.5.0] - 2026-12-22
 - **+40 Extra Verified Real Car Models (`282` Total Crash-Free Labels!) + Wave 2 Miami Sports Jersey Collection (`109` Total Native `.dgtex` Overrides!):**
   - **40 Extra Verified GTA VI 1.0.2.1 Car Models (`car_models_expanded = true`, 45 hashes):** *F-150 Raptor, Bronco, Ram 2500, Tundra, Wrangler, 718 Cayman, Macan, AE86 Trueno, Impreza WRX, Eclipse, Civic Type R FK8, Firebird, Chevelle SS, F8 Tributo, California, Zerouno, GLS-Class, Dawn, Vanquish, Victor, Infiniti Q45, Seville, Suburban, Range Rover, Crew Chief 715, Rezvani Tank, Meyers Manx, Golf MK1, YZ450F, V-Rod, Express Van, Econoline, Astro Van, Caravan, NPR Box Truck, Freightliner, International, Unmarked Crown Victoria, Sienna, Falcon*.
