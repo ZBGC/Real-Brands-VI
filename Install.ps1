@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Brands VI v1.2.0 (Luau HUD Brands + 82 Real 3D Car Grill/Trunk Badges .dgtex)
+# Install.ps1 - Installs Real Brands VI v1.3.0 (Luau HUD Brands + 99 .dgtex: 82 Car Badges, Chevy Gauge, 8 Ammo Boxes & 8 Miami Sports Jerseys/Rolex)
 [CmdletBinding()]
 param([string]$RunnerDir)
 $ErrorActionPreference = 'Stop'
@@ -34,7 +34,7 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Brands VI v1.2.0 (Compact HUD + 46 Car Models + 82 3D Car Badges) into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Brands VI v1.3.0 (Compact HUD + 46 Car Models + 99 3D Badges, Ammo & Miami Jerseys) into: $target" -ForegroundColor Cyan
 
 # 1. Install Luau scripts
 $scriptsDir = Join-Path $target 'scripts'
@@ -43,14 +43,14 @@ New-Item -ItemType Directory -Force -Path $scriptsDir, $libDir | Out-Null
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'bin\scripts\real_brands_vi.luau') -Destination (Join-Path $scriptsDir 'real_brands_vi.luau') -Force
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'bin\scripts\lib\real_brands_vi_config.luau') -Destination (Join-Path $libDir 'real_brands_vi_config.luau') -Force
 
-# 2. Install 82 modular 3D Car Grill/Trunk Badge .dgtex overrides
-$badgeSrc = Join-Path $PSScriptRoot 'bin\mods\textures\real-brands\badges'
-$badgeDst = Join-Path $target 'mods\textures\real-brands\badges'
-if (Test-Path -LiteralPath $badgeDst) { Remove-Item -LiteralPath $badgeDst -Recurse -Force }
-New-Item -ItemType Directory -Force -Path $badgeDst | Out-Null
-Copy-Item -Path (Join-Path $badgeSrc '*') -Destination $badgeDst -Recurse -Force
-$cnt = (Get-ChildItem -Path $badgeDst -Recurse -Filter '*.dgtex').Count
-Write-Host "  [OK] Installed $cnt 3D Car Grill/Trunk Badge .dgtex overrides across 16 brands" -ForegroundColor Green
+# 2. Install modular .dgtex overrides (badges\, ammo\, jerseys\)
+$brandTexSrc = Join-Path $PSScriptRoot 'bin\mods\textures\real-brands'
+$brandTexDst = Join-Path $target 'mods\textures\real-brands'
+if (Test-Path -LiteralPath $brandTexDst) { Remove-Item -LiteralPath $brandTexDst -Recurse -Force }
+New-Item -ItemType Directory -Force -Path $brandTexDst | Out-Null
+Copy-Item -Path (Join-Path $brandTexSrc '*') -Destination $brandTexDst -Recurse -Force
+$cnt = (Get-ChildItem -Path $brandTexDst -Recurse -Filter '*.dgtex').Count
+Write-Host "  [OK] Installed $cnt .dgtex overrides (82 car badges + Chevy gauge, 8 ammo boxes, 8 Miami jerseys/tees & Rolex)" -ForegroundColor Green
 
 # 3. Ensure data\ttdb junction exists on VODKA so vise-textures.asi activates cleanly
 $ttdbLink = Join-Path $target 'data\ttdb'
@@ -77,4 +77,4 @@ if (Test-Path -LiteralPath $oldMod) {
     Write-Host 'Rename it to RealBrands_BySFXenzo.asi.disabled (or remove it) so it cannot cause 0xC0000005 crashes or conflict.' -ForegroundColor Yellow
 }
 
-Write-Host 'Done! Start GTA VI and check vise.log for "[RealBrandsVI] v1.2.0" and "vise-textures".' -ForegroundColor Green
+Write-Host 'Done! Start GTA VI and check vise.log for "[RealBrandsVI] v1.3.0" and "vise-textures".' -ForegroundColor Green

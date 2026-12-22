@@ -1,14 +1,16 @@
-# Real Brands VI (Crash-Free VISE Luau Mod + 82 Real 3D Car Grill/Trunk Badges)
+# Real Brands VI (Crash-Free HUD Brands + 99 `.dgtex`: 3D Car Badges, Ammo Boxes & Miami Sports Jerseys)
 
 ![Real 3D Car Badges Preview](docs/badges_preview.png)
+![Miami Sports Jerseys & Real Ammo Boxes Preview](docs/jerseys_ammo_preview.png)
 
-**Full-length, crash-free real-world vehicle makes, 46 iconic car models, firearm brands, AND 82 original 3D car grill/hood/trunk emblem `.dgtex` overrides for GTA VI (1.0.2.1) via VISE 0.9.5+.**
+**Full-length, crash-free real-world vehicle makes, 46 iconic car models, firearm brands, AND 99 original `.dgtex` overrides (82 3D car grill/trunk badges + Chevrolet tachometer gauge cluster + 8 real firearm ammo boxes + 8 wearable Miami Heat / Miami Dolphins jerseys, Florida tees & Rolex watch dial) for GTA VI (1.0.2.1) via VISE 0.9.5+.**
 
 Part of the **Real Miami Suite**:
-- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(crash-free map, HUD & airport place names)*
-- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(36 original 3D world signage `.dgtex` overrides)*
-- [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(in-game phone app rebrand & icons)*
-- **Real-Brands-VI** *(this repo — crash-free real car makes & firearm brands)*
+- [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(crash-free map, HUD, airport names + 10 custom Miami map blips)*
+- [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(88 original 3D world signage, Florida plates, police/EMS & Metrorail `.dgtex` overrides)*
+- [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(100% phone home screen: 18 real apps, in-app branding & Miami wallpapers)*
+- **Real-Brands-VI** *(this repo — crash-free car/firearm brands + 99 `.dgtex` badges, ammo & Miami sports jerseys)*
+- [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
 
 ---
 
@@ -49,8 +51,8 @@ Unlocked simultaneously with Compact HUD Mode: **Camry, '19 Charger, '07 Charger
 - **SMGs & Rifles:** HK MP5, HK MP5K, HK G36, Zastava M92, Norinco Type 79, Colt M4A1 5.56, AK-47, AK-74M, Smith & Wesson M&P15
 - **Shotguns & Snipers:** Mossberg 500, Mossberg 590, Mossberg Patriot, Remington 870, Remington 870 Sawed-Off, Remington 700, Remington MSR, Beretta 1301, Beretta A300, Beretta 686, Saiga-12
 
-### 5. Real 3D Car Grill, Hood & Trunk Badges — `mods\textures\real-brands\badges\` (82 `.dgtex` Overrides · 0 Text Slots!)
-Non-destructive `vise-textures.asi` overrides replacing physical 3D vehicle manufacturer emblems across **16 real-world brands** (zero `.rpf`/`.ttpf` edits, zero VISE text slots used, organized into modular per-brand folders):
+### 5. Real 3D Car Grill, Hood, Trunk Badges & Gauge Cluster — `mods\textures\real-brands\badges\` (83 `.dgtex` Overrides · 0 Text Slots!)
+Non-destructive `vise-textures.asi` overrides replacing physical 3D vehicle manufacturer emblems across **18 real-world brands** PLUS the **Chevrolet Tachometer Gauge Cluster** (`0xBE13FA1ED9B9E90D`, replacing `DECLASSE` right on the dashboard!):
 - **Ford** *(23 badges — classic Blue Oval + Mustang 5.0L Supercharged, Transit, F-150, F-450 Super Duty, Bronco, Expedition, Ford Motor Company)*
 - **Dodge / Ram** *(11 badges — crimson metallic Ram Head shield + Ram 2500, HEMI, ProMaster, Rebel 4x4, Dodge 4x4)*
 - **Chevrolet & Corvette** *(8 badges — metallic Gold, Red SS & Blackout Bowties, K5 Blazer, S-10, Corvette C8 & classic crossed flags)*
@@ -66,6 +68,20 @@ Non-destructive `vise-textures.asi` overrides replacing physical 3D vehicle manu
 - **Land Rover** *(2 badges — British Racing Green oval + Land Rover Sport)*
 - **Audi** *(1 badge — chrome Four Rings + R8)* · **Jaguar** *(XE SV)* · **Kawasaki** · **Ducati** *(Panigale V4)* · **Hummer**
 
+### 6. Real Firearm Ammo Boxes — `mods\textures\real-brands\ammo\` (8 `.dgtex` Overrides · 0 Text Slots!)
+Replaces stock fictional ammo box & gun-case textures in `ttdb_weapons_0_1.ttpf`:
+- **Remington UMC 9mm** (`0x5E355A6440D81B89`) · **Remington Express 12ga Shotgun** (`0x35497BAB665A3B42`)
+- **Federal American Eagle 5.56 Rifle** (`0x2CF6F4B55EF8223D`) · **Federal 9mm Luger Pistol** (`0x09E4ED48C7499B10`)
+- **Winchester USA 9mm SMG** (`0x97EB514BCB5E9594`) · **Hornady Match .308 Win Sniper** (`0x958994EF8471D448`)
+- **CCI Mini-Mag .22 LR** (`0x2919A8C63CEC9E70`) · **Miami, FL Custom Firearms Case Label** (`0xC4821F7BB6525957`)
+
+### 7. Wearable Miami Sports Jerseys, Florida Tees & Luxury Watch — `mods\textures\real-brands\jerseys\` (8 `.dgtex` Overrides · 0 Text Slots!)
+Overrides ped clothing decoration textures in `data\ttdb\peds\decorations_0_3..3_3.ttpf` so **both Jason/Lucia and Miami NPCs** rock real Miami sports gear:
+- **Miami Heat Champions Basketball Jersey** (`0x8826B0131CE3F90B`) · **Miami Heat Vice Nights #22 Butler** (`0x003165320BACA570`) · **Miami Heat Shield Crest** (`0x0AB5A8BB6FA862C8`)
+- **Miami Dolphins Aqua Script Jersey** (`0x07CE8EB5DC776EC0`) · **Miami Dolphins Jersey Sleeves** (`0x0F235148F339109D`)
+- **Miami Sunset Palm Graphic Tee** (`0xF51C779CA38D09B1`) · **Florida Gators Graphic Tee** (`0x090A9B8C81CD33DC`)
+- **Rolex Daytona Luxury Watch Dial** (`0x2D2F4268C549B8A8`)
+
 ---
 
 ## Requirements
@@ -77,9 +93,9 @@ Non-destructive `vise-textures.asi` overrides replacing physical 3D vehicle manu
 ## Installation
 1. Close the game.
 2. If you previously installed `mods\RealBrands_BySFXenzo.asi`, **remove or rename it to `RealBrands_BySFXenzo.asi.disabled`** so it does not conflict or crash.
-3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA, installs both Luau scripts and all 82 `.dgtex` car badges, and verifies the `data\ttdb` junction).
-   - *Want text-only without 3D badges?* Delete `mods\textures\real-brands\badges\`, or delete any individual brand subfolder inside it.
-4. Launch GTA VI — verify `[RealBrandsVI] v1.2.0 (compact HUD mode) loaded: 149 brand/model label(s) overridden (0 failed)` in `vise.log`.
+3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA, installs both Luau scripts and all 99 `.dgtex` badges, ammo boxes & Miami jerseys, and verifies the `data\ttdb` junction).
+   - *Want modular control?* Delete any subfolder inside `mods\textures\real-brands\` (`badges\`, `ammo\`, `jerseys\`, or any individual car brand folder).
+4. Launch GTA VI — verify `[RealBrandsVI] v1.3.0 (compact HUD mode) loaded: 149 brand/model label(s) overridden (0 failed)` in `vise.log`.
 
 ---
 
