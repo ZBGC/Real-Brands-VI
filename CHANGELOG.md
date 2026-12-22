@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.0.1] - 2026-12-21
+- **Compact HUD Slot Optimization (-74 global VISE slots saved!):** Default `car_makes` now overrides the 45 primary vehicle HUD `joaat` hashes (`116` total slots with all 55 firearms), while moving the 74 secondary mod-shop/livery duplicates into opt-in `car_makes_extra = false`. Frees massive headroom so **Real-South-Florida v1.2.0** (302 slots) + **Real-Apps-VI** (60) + **Real-Brands-VI** (116) all run together at `478 / 512` slots!
+
 ## [1.0.0] - 2026-12-21
 - Initial release for GTA VI 1.0.2.1 + VISE 0.9.5+ (`vise-luau.asi`).
 - Crash-free replacement for memory-scanning brand ASIs using native `vise.gameui.text_override`.

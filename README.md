@@ -21,11 +21,11 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 
 ---
 
-## Included Categories (190 Slots Default — Fits Safely Under VISE's 512 Global Limit)
+## Included Categories (116 Slots Default — Fits Comfortably Under VISE's 512 Global Limit)
 
 All categories can be toggled or edited in `scripts\lib\real_brands_vi_config.luau`:
 
-### 1. Vehicle Manufacturers — `car_makes = true` (45 Brands · 119 Hashes)
+### 1. Vehicle Manufacturers — `car_makes = true` (45 Brands · 45 Primary HUD Hashes)
 Rebrands **every vehicle HUD & shop manufacturer name** in the game:
 - **Exotics & Sports:** Grotti → **Ferrari**, Pegassi → **Lamborghini**, Pfister → **Porsche**, Progen → **McLaren**, Truffade → **Bugatti**, Granforma → **Pagani**, Overflod → **Koenigsegg**, Dewbauchee → **Aston Martin**, Lampadati → **Maserati**, Ocelot → **Jaguar**
 - **Luxury & Euro:** Benefactor → **Mercedes-Benz**, Ubermacht → **BMW**, Obey → **Audi**, Buckingham → **Rolls-Royce**, Enus / Ascot → **Bentley**, Gallivanter → **Land Rover**, Vulcar → **Volvo**, BF → **Volkswagen**, Weeny → **MINI**
@@ -58,7 +58,7 @@ Running standalone (or don't need `weapon_models`)? Open `scripts\lib\real_brand
 2. If you previously installed `mods\RealBrands_BySFXenzo.asi`, **remove or rename it to `RealBrands_BySFXenzo.asi.disabled`** so it does not conflict or crash.
 3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA).
    - *Manual install:* copy `bin\scripts\real_brands_vi.luau` and `bin\scripts\lib\real_brands_vi_config.luau` into `<runner>\scripts\`.
-4. Launch GTA VI — verify `[RealBrandsVI] v1.0.0 loaded: 190 brand label(s) overridden (0 failed)` in `vise.log`.
+4. Launch GTA VI — verify `[RealBrandsVI] v1.0.1 loaded: 116 brand label(s) overridden (0 failed)` in `vise.log`.
 
 ---
 

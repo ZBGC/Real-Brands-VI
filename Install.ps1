@@ -34,7 +34,7 @@ if (-not $target) {
     }
 }
 
-Write-Host "Installing Real Brands VI v1.0.0 into: $target"
+Write-Host "Installing Real Brands VI v1.0.1 into: $target"
 $scriptsDir = Join-Path $target 'scripts'
 $libDir = Join-Path $scriptsDir 'lib'
 New-Item -ItemType Directory -Force -Path $scriptsDir, $libDir | Out-Null
@@ -49,4 +49,4 @@ if (Test-Path -LiteralPath $oldMod) {
     Write-Host 'Rename it to RealBrands_BySFXenzo.asi.disabled (or remove it) so it cannot cause 0xC0000005 crashes or conflict.' -ForegroundColor Yellow
 }
 
-Write-Host 'Done! Start GTA VI and check vise.log for "[RealBrandsVI] v1.0.0 loaded".' -ForegroundColor Green
+Write-Host 'Done! Start GTA VI and check vise.log for "[RealBrandsVI] v1.0.1 loaded".' -ForegroundColor Green
