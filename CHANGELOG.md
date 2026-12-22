@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.5.2] - 2026-12-22
+- **Fix: crash while loading.** Real Miami Radio, bundled since v1.5.1, is now off by default. On game build 1.0.2.1 the game crashed about a second after the five stations were added, and loaded normally with only the radio turned off.
+- Installing this version turns off a radio script left by v1.5.1 and keeps your music files.
+- The radio is still included in `optional\real-miami-radio\` and can be installed with `Install.bat -IncludeRadio`.
+
 ## [1.5.1] - 2026-12-22
 - **Bundled Real Miami Radio Stations Right Inside Real Brands VI:**
   - Adds **5 iconic Miami radio stations** onto GTA VI's native radio wheel via `vise.gameui.radio.station_add` + `tile_set`: **Power 96 (96.5 FM)**, **Y100 Miami (100.7 FM)**, **99 JAMZ (99.1 FM)**, **El Zol 106.7 FM**, and **Miami Vice 80s FM (88.4 FM)** with official logo tiles, built-in FM station-ID bumpers, and drop-in `.wav` music folders (`Sync-Radio-Tracks.bat`).
