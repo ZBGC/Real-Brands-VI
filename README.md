@@ -1,5 +1,7 @@
 # Real Brands VI v1.7.0 (740 Real Car and Gun Names + 124 Badge, Ammo, Jersey and Streetwear Textures)
 
+![Real Brands VI](docs/banner.jpg)
+
 ![Real car and gun names](docs/preview_v170_names.png)
 ![Real streetwear](docs/streetwear_v160_preview.png)
 ![Real 3D Car Badges Preview](docs/badges_preview.png)
