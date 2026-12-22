@@ -9,7 +9,7 @@
 - **Mega `.dgtex` Expansion (+17 new overrides — 99 `.dgtex` total, 0 Extra VISE Text Slots!):**
   - **`badges/` (+1 new — 83 total):** **Chevrolet Tachometer Gauge Cluster** (`0xBE13FA1ED9B9E90D`, replacing `DECLASSE` right on the instrument cluster!).
   - **`ammo/` (NEW — 8 real firearm ammo boxes in `ttdb_weapons_0_1.ttpf`):** **Remington UMC 9mm**, **Remington Express 12ga**, **Federal American Eagle 5.56**, **Federal 9mm Luger**, **Winchester USA 9mm**, **Hornady Match .308 Win**, **CCI Mini-Mag .22 LR**, and **Miami, FL Custom Firearms Case Label**.
-  - **`jerseys/` (NEW — 8 wearable Miami sports jerseys, Florida tees & Rolex watch in `data\ttdb\peds\decorations_0_3..3_3.ttpf`):** **Miami Heat Champions Basketball Jersey**, **Miami Heat Vice Nights #22 Butler**, **Miami Heat Shield Crest**, **Miami Dolphins Aqua Script Jersey**, **Miami Dolphins Jersey Sleeves**, **Miami Sunset Palm Tee**, **Florida Gators Graphic Tee**, and **Rolex Daytona Luxury Watch Dial** — worn by both Jason/Lucia and Miami NPCs!
+  - **`jerseys/` (NEW — 8 wearable Miami sports jerseys, Florida tees & Rolex watch in `data\ttdb\peds\decorations_0_3..3_3.ttpf`):** **Miami Heat Champions Basketball Jersey**, **Miami Heat Vice Nights #34 Giannis Antetokounmpo**, **Miami Heat Official Crest**, **Miami Dolphins Official Chest & Sleeve Logos**, **Miami Sunset Palm Tee**, **Florida Gators Official Tee**, and **Rolex Daytona Luxury Watch Dial** — worn by both Jason/Lucia and Miami NPCs!
 - Updated `Install.ps1` to copy all modular texture folders (`badges\`, `ammo\`, `jerseys\`).
 
 ## [1.2.0] - 2026-12-21

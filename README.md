@@ -77,7 +77,7 @@ Replaces stock fictional ammo box & gun-case textures in `ttdb_weapons_0_1.ttpf`
 
 ### 7. Wearable Miami Sports Jerseys, Florida Tees & Luxury Watch — `mods\textures\real-brands\jerseys\` (8 `.dgtex` Overrides · 0 Text Slots!)
 Overrides ped clothing decoration textures in `data\ttdb\peds\decorations_0_3..3_3.ttpf` so **both Jason/Lucia and Miami NPCs** rock real Miami sports gear:
-- **Miami Heat Champions Basketball Jersey** (`0x8826B0131CE3F90B`) · **Miami Heat Vice Nights #22 Butler** (`0x003165320BACA570`) · **Miami Heat Shield Crest** (`0x0AB5A8BB6FA862C8`)
+- **Miami Heat Champions Basketball Jersey** (`0x8826B0131CE3F90B`) · **Miami Heat Vice Nights #34 Giannis Antetokounmpo** (`0x003165320BACA570`) · **Miami Heat Official Crest** (`0x0AB5A8BB6FA862C8`)
 - **Miami Dolphins Aqua Script Jersey** (`0x07CE8EB5DC776EC0`) · **Miami Dolphins Jersey Sleeves** (`0x0F235148F339109D`)
 - **Miami Sunset Palm Graphic Tee** (`0xF51C779CA38D09B1`) · **Florida Gators Graphic Tee** (`0x090A9B8C81CD33DC`)
 - **Rolex Daytona Luxury Watch Dial** (`0x2D2F4268C549B8A8`)
