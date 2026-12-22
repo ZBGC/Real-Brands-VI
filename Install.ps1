@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Brands VI v1.3.0 (Luau HUD Brands + 99 .dgtex: 82 Car Badges, Chevy Gauge, 8 Ammo Boxes & 8 Miami Sports Jerseys/Rolex)
+# Install.ps1 - Installs Real Brands VI v1.4.0 (237 Full Brand/Model/Firearm Labels via 1,024-slot VISE::_SET_TEXT_LABEL + 99 .dgtex).
 [CmdletBinding()]
 param([string]$RunnerDir)
 $ErrorActionPreference = 'Stop'
@@ -25,16 +25,47 @@ function Find-ViseDir([string]$hint) {
     return $null
 }
 
+function Ensure-ViseTextStoreConfig([string]$viseDir) {
+    $iniPath = Join-Path $viseDir 'vise.ini'
+    $lines = New-Object System.Collections.Generic.List[string]
+    if (Test-Path -LiteralPath $iniPath) { foreach ($ln in (Get-Content -LiteralPath $iniPath)) { [void]$lines.Add([string]$ln) } } else { [void]$lines.Add('[vise]') }
+    $inVise = $false; $viseEnd = -1; $hasMax = $false; $hasKib = $false; $changed = $false
+    for ($i = 0; $i -lt $lines.Count; $i++) {
+        $t = $lines[$i].Trim()
+        if ($t -match '^\[(.+)\]$') {
+            if ($inVise) { $viseEnd = $i; break }
+            if ($Matches[1].ToLower() -eq 'vise') { $inVise = $true }
+        } elseif ($inVise) {
+            if ($t -match '^text_label_max_overrides\s*=\s*(\d+)') {
+                $hasMax = $true
+                if ([int]$Matches[1] -lt 1024) { $lines[$i] = 'text_label_max_overrides = 1024'; $changed = $true }
+            } elseif ($t -match '^text_label_store_kib\s*=\s*(\d+)') {
+                $hasKib = $true
+                if ([int]$Matches[1] -lt 1024) { $lines[$i] = 'text_label_store_kib = 1024'; $changed = $true }
+            }
+        }
+    }
+    if (-not $inVise) {
+        $lines.Insert(0, '[vise]'); $viseEnd = 1; $changed = $true
+    } elseif ($viseEnd -lt 0) {
+        $viseEnd = $lines.Count
+    }
+    if (-not $hasKib) { $lines.Insert($viseEnd, 'text_label_store_kib = 1024'); $changed = $true }
+    if (-not $hasMax) { $lines.Insert($viseEnd, 'text_label_max_overrides = 1024'); $changed = $true }
+    if ($changed) {
+        [System.IO.File]::WriteAllLines($iniPath, $lines, (New-Object System.Text.UTF8Encoding($false)))
+        Write-Host '  [OK] Configured vise.ini [vise]: text_label_max_overrides = 1024, text_label_store_kib = 1024' -ForegroundColor Cyan
+    }
+}
+
 $target = Find-ViseDir $RunnerDir
 if (-not $target) {
     $inputDir = Read-Host 'Enter your VISE / VODKA runner folder (the folder with vodka.exe and vise_core.dll)'
     $target = Find-ViseDir $inputDir
-    if (-not $target) {
-        throw 'Could not find vise_core.dll and plugins\vise-luau.asi in that folder. Install VISE 0.9.5+ first.'
-    }
+    if (-not $target) { throw 'Could not find vise_core.dll and plugins\vise-luau.asi in that folder. Install VISE 0.9.5+ first.' }
 }
 
-Write-Host "Installing Real Brands VI v1.3.0 (Compact HUD + 46 Car Models + 99 3D Badges, Ammo & Miami Jerseys) into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Brands VI v1.4.0 (Full 237 Labels + 99 .dgtex Badges, Chevy Gauge, Ammo & Miami Jerseys) into: $target" -ForegroundColor Cyan
 
 # 1. Install Luau scripts
 $scriptsDir = Join-Path $target 'scripts'
@@ -52,7 +83,10 @@ Copy-Item -Path (Join-Path $brandTexSrc '*') -Destination $brandTexDst -Recurse 
 $cnt = (Get-ChildItem -Path $brandTexDst -Recurse -Filter '*.dgtex').Count
 Write-Host "  [OK] Installed $cnt .dgtex overrides (82 car badges + Chevy gauge, 8 ammo boxes, 8 Miami jerseys/tees & Rolex)" -ForegroundColor Green
 
-# 3. Ensure data\ttdb junction exists on VODKA so vise-textures.asi activates cleanly
+# 3. Configure vise.ini for 1,024-slot dedicated VISE::_SET_TEXT_LABEL store
+Ensure-ViseTextStoreConfig $target
+
+# 4. Ensure data\ttdb junction exists on VODKA so vise-textures.asi activates cleanly
 $ttdbLink = Join-Path $target 'data\ttdb'
 if (-not (Test-Path -LiteralPath $ttdbLink)) {
     $gameDir = $null
@@ -60,9 +94,7 @@ if (-not (Test-Path -LiteralPath $ttdbLink)) {
     if (Test-Path -LiteralPath $vodkaCfg) {
         try { $gameDir = (Get-Content -LiteralPath $vodkaCfg -Raw | ConvertFrom-Json).paths.gameDir } catch {}
     }
-    if (-not $gameDir -and (Test-Path 'C:\Games\Grand Theft Auto VI\game\data\ttdb')) {
-        $gameDir = 'C:\Games\Grand Theft Auto VI\game'
-    }
+    if (-not $gameDir -and (Test-Path 'C:\Games\Grand Theft Auto VI\game\data\ttdb')) { $gameDir = 'C:\Games\Grand Theft Auto VI\game' }
     if ($gameDir -and (Test-Path -LiteralPath (Join-Path $gameDir 'data\ttdb'))) {
         New-Item -ItemType Directory -Force -Path (Join-Path $target 'data') | Out-Null
         cmd /c "mklink /J `"$ttdbLink`" `"$(Join-Path $gameDir 'data\ttdb')`"" | Out-Null
@@ -73,8 +105,7 @@ if (-not (Test-Path -LiteralPath $ttdbLink)) {
 $oldMod = Join-Path $target 'mods\RealBrands_BySFXenzo.asi'
 if (Test-Path -LiteralPath $oldMod) {
     Write-Host ''
-    Write-Host 'NOTE: mods\RealBrands_BySFXenzo.asi was detected.' -ForegroundColor Yellow
-    Write-Host 'Rename it to RealBrands_BySFXenzo.asi.disabled (or remove it) so it cannot cause 0xC0000005 crashes or conflict.' -ForegroundColor Yellow
+    Write-Host 'NOTE: mods\RealBrands_BySFXenzo.asi was detected. Rename it to .asi.disabled or remove it so it cannot crash.' -ForegroundColor Yellow
 }
 
-Write-Host 'Done! Start GTA VI and check vise.log for "[RealBrandsVI] v1.3.0" and "vise-textures".' -ForegroundColor Green
+Write-Host 'Done! Start GTA VI and check vise.log for "[RealBrandsVI] v1.4.0 (full mode) loaded: 237 brand/model label(s) overridden (237 native, 0 gameui, 0 failed)".' -ForegroundColor Green

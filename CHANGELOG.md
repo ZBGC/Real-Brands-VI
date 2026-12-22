@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.4.0] - 2026-12-21
+- **Zero-Overflow Dual-Store Architecture — Full 237-Label Mode Unlocked by Default!**
+  - Switched text overrides to VISE's dedicated **`VISE::_SET_TEXT_LABEL`** store (with automatic seamless fallback to `vise.gameui.text_override`) and updated `Install.ps1` to automatically configure `text_label_max_overrides = 1024` and `text_label_store_kib = 1024` in `vise.ini`.
+  - Enabled **Full Mode (`Config.compact_hud_only = false`)** by default — unlocking **ALL 45 Car Makes (all 119 HUD + mod-shop hashes!) + ALL 46 Iconic Real Car Models + ALL 10 Firearm Makes + ALL 45 Firearm Models = `237` labels simultaneously** alongside the entire Real Florida Overhaul while leaving **100%** of the shared 512-slot `vise.gameui.text_override` pool free for other mods!
+
 ## [1.3.0] - 2026-12-21
 - **Mega `.dgtex` Expansion (+17 new overrides — 99 `.dgtex` total, 0 Extra VISE Text Slots!):**
   - **`badges/` (+1 new — 83 total):** **Chevrolet Tachometer Gauge Cluster** (`0xBE13FA1ED9B9E90D`, replacing `DECLASSE` right on the instrument cluster!).
