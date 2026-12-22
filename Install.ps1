@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Brands VI v1.5.0 (282 Full Brand/Model/Firearm Labels via 1,024-slot VISE::_SET_TEXT_LABEL + 109 .dgtex).
+# Install.ps1 - Installs Real Brands VI v1.5.1 (282 Full Brand/Model/Firearm Labels + 109 .dgtex Badges/Ammo/Jerseys + 5 Native Miami Radio Stations!).
 [CmdletBinding()]
 param([string]$RunnerDir)
 $ErrorActionPreference = 'Stop'
@@ -67,12 +67,31 @@ if (-not $target) {
 
 Write-Host "Installing Real Brands VI v1.5.0 (Full 237 Labels + 109 .dgtex Badges, Chevy Gauge, Ammo & Miami Jerseys) into: $target" -ForegroundColor Cyan
 
-# 1. Install Luau scripts
+# 1. Install Luau scripts (Real Brands VI + bundled Real Miami Radio)
 $scriptsDir = Join-Path $target 'scripts'
 $libDir = Join-Path $scriptsDir 'lib'
 New-Item -ItemType Directory -Force -Path $scriptsDir, $libDir | Out-Null
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'bin\scripts\real_brands_vi.luau') -Destination (Join-Path $scriptsDir 'real_brands_vi.luau') -Force
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'bin\scripts\lib\real_brands_vi_config.luau') -Destination (Join-Path $libDir 'real_brands_vi_config.luau') -Force
+Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'bin\scripts\real_miami_radio.luau') -Destination (Join-Path $scriptsDir 'real_miami_radio.luau') -Force
+Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'bin\scripts\lib\real_miami_radio_config.luau') -Destination (Join-Path $libDir 'real_miami_radio_config.luau') -Force
+
+# Copy Real Miami Radio tiles & default station_id.wav bumpers (preserving user .wav tracks!)
+$radioSrc = Join-Path $PSScriptRoot 'bin\scripts\real_miami_radio'
+$radioDst = Join-Path $scriptsDir 'real_miami_radio'
+New-Item -ItemType Directory -Force -Path (Join-Path $radioDst 'tiles') | Out-Null
+Copy-Item -Path (Join-Path $radioSrc 'tiles\*') -Destination (Join-Path $radioDst 'tiles') -Force
+foreach ($st in (Get-ChildItem -LiteralPath (Join-Path $radioSrc 'stations') -Directory)) {
+    $dstSt = Join-Path $radioDst ("stations\" + $st.Name)
+    New-Item -ItemType Directory -Force -Path $dstSt | Out-Null
+    Copy-Item -Path (Join-Path $st.FullName '*') -Destination $dstSt -Force
+}
+if (Test-Path -LiteralPath (Join-Path $PSScriptRoot 'Sync-Radio-Tracks.ps1')) {
+    & (Join-Path $PSScriptRoot 'Sync-Radio-Tracks.ps1') -RunnerDir $target
+} else {
+    Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'bin\scripts\lib\real_miami_radio_tracks.luau') -Destination (Join-Path $libDir 'real_miami_radio_tracks.luau') -Force
+}
+Write-Host "  [OK] Installed Real Miami Radio (5 native stations: Power 96, Y100, 99 JAMZ, El Zol 106.7, Miami Vice 80s)" -ForegroundColor Green
 
 # 2. Install modular .dgtex overrides (badges\, ammo\, jerseys\)
 $brandTexSrc = Join-Path $PSScriptRoot 'bin\mods\textures\real-brands'
@@ -81,7 +100,7 @@ if (Test-Path -LiteralPath $brandTexDst) { Remove-Item -LiteralPath $brandTexDst
 New-Item -ItemType Directory -Force -Path $brandTexDst | Out-Null
 Copy-Item -Path (Join-Path $brandTexSrc '*') -Destination $brandTexDst -Recurse -Force
 $cnt = (Get-ChildItem -Path $brandTexDst -Recurse -Filter '*.dgtex').Count
-Write-Host "  [OK] Installed $cnt .dgtex overrides (82 car badges + Chevy gauge, 8 ammo boxes, 8 Miami jerseys/tees & Rolex)" -ForegroundColor Green
+Write-Host "  [OK] Installed $cnt .dgtex overrides (82 car badges + Chevy gauge, 8 ammo boxes, 18 Miami jerseys/tees & Rolex)" -ForegroundColor Green
 
 # 3. Configure vise.ini for 1,024-slot dedicated VISE::_SET_TEXT_LABEL store
 Ensure-ViseTextStoreConfig $target
@@ -108,4 +127,4 @@ if (Test-Path -LiteralPath $oldMod) {
     Write-Host 'NOTE: mods\RealBrands_BySFXenzo.asi was detected. Rename it to .asi.disabled or remove it so it cannot crash.' -ForegroundColor Yellow
 }
 
-Write-Host 'Done! Start GTA VI and check vise.log for "[RealBrandsVI] v1.5.0 (full mode) loaded: 237 brand/model label(s) overridden (237 native, 0 gameui, 0 failed)".' -ForegroundColor Green
+Write-Host 'Done! Start GTA VI and check vise.log for "[RealBrandsVI] v1.5.0 (full mode) loaded: 282 brand/model label(s) overridden" + "[RealMiamiRadio] v1.0.0 loaded: 5 Miami radio station(s)".' -ForegroundColor Green

@@ -14,16 +14,18 @@ if (-not $target -or -not (Test-Path -LiteralPath $target)) {
     $target = Read-Host 'Enter your VISE / VODKA runner folder'
 }
 
-foreach ($rel in @('scripts\real_brands_vi.luau', 'scripts\lib\real_brands_vi_config.luau')) {
+foreach ($rel in @('scripts\real_brands_vi.luau', 'scripts\lib\real_brands_vi_config.luau', 'scripts\real_miami_radio.luau', 'scripts\lib\real_miami_radio_config.luau', 'scripts\lib\real_miami_radio_tracks.luau')) {
     $p = Join-Path $target $rel
     if (Test-Path -LiteralPath $p) {
         Remove-Item -LiteralPath $p -Force
         Write-Host "Removed $p"
     }
 }
-$badgesDir = Join-Path $target 'mods\textures\real-brands'
-if (Test-Path -LiteralPath $badgesDir) {
-    Remove-Item -LiteralPath $badgesDir -Recurse -Force
-    Write-Host "Removed $badgesDir"
+foreach ($dirRel in @('mods\textures\real-brands', 'scripts\real_miami_radio')) {
+    $d = Join-Path $target $dirRel
+    if (Test-Path -LiteralPath $d) {
+        Remove-Item -LiteralPath $d -Recurse -Force
+        Write-Host "Removed $d"
+    }
 }
 Write-Host 'Uninstall complete.' -ForegroundColor Green
