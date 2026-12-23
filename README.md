@@ -1,4 +1,4 @@
-# Real Brands VI v1.8.1 (1,045 Real Car, Gun and Clothing Names + 325 Textures)
+# Real Brands VI v1.8.2 (1,045 Real Car, Gun and Clothing Names + 331 Textures)
 
 ![Real Brands VI](docs/banner.jpg)
 
@@ -14,7 +14,7 @@ Part of the **Real Miami Suite**:
 - [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(517 real names on the map and real logo pins)*
 - [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(2,012 real road sign models, real storefronts, gas stations and banks, 197 police and civic car decals, billboards and Florida plates)*
 - [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(all 18 phone apps with their real names and icons, plus Miami wallpapers)*
-- **Real-Brands-VI** *(this repo: 1,045 names, 325 textures and 16 cars with new badges)*
+- **Real-Brands-VI** *(this repo: 1,045 names, 331 textures and 23 cars with new badges)*
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
 
 ---
@@ -29,6 +29,12 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 - Cleanly restores all stock labels on script unload.
 
 ---
+
+## New in v1.8.2
+
+- **Real Ram badge on the Dodge and Ram trucks:** the real shield with the ram's head on the grille, tailgate, hood and steering wheel, in place of the bull. Its raised shape is real too, so the bull no longer shows through.
+- **Real lettering in chrome:** RAM 1500, RAM 2500, RAM 3500, HEMI, CHARGER, DURANGO, DODGE and TRADESMAN on the doors, hoods and tailgates.
+- Seven models: Ram 1500, the 1995 Ram 1500, Ram 2500, Ram 3500, '07 Charger, Durango and the '79 Tradesman van.
 
 ## New in v1.8.1
 
@@ -103,9 +109,9 @@ To try it anyway, run this in the extracted folder: `Install.bat -IncludeRadio`.
 ## Installation
 1. Close the game.
 2. If you previously installed `mods\RealBrands_BySFXenzo.asi`, **remove or rename it to `RealBrands_BySFXenzo.asi.disabled`** so it does not conflict or crash.
-3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA, installs the script, 325 `.dgtex` badges, ammo boxes, jerseys and clothes and the 16 cars, and verifies the `data\ttdb` junction).
+3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA, installs the script, 331 `.dgtex` badges, ammo boxes, jerseys and clothes and the 23 cars, and verifies the `data\ttdb` junction).
    - *Want modular control?* Delete any subfolder inside `mods\textures\real-brands\` (`badges\`, `ammo\`, `jerseys\`, `streetwear\`, or any individual car brand folder). Delete `mods\stream\real-brands-cars\` to get the game's car badges back. Delete `mods\stream\real-brands-cars\` to get the game's car badges back.
-4. Launch GTA VI. `vise.log` shows a `[RealBrandsVI] v1.8.1` line with 1045 labels.
+4. Launch GTA VI. `vise.log` shows a `[RealBrandsVI] v1.8.2` line with 1045 labels.
 
 ---
 

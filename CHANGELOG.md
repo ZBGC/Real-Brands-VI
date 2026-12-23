@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.8.2] - 2026-12-23
+- **Real Ram badge on the Dodge and Ram trucks:** the real shield with the ram's head on the grille, tailgate, hood and steering wheel, in place of the bull. Its raised shape is real too, so the bull no longer shows through.
+- **Real lettering in chrome:** RAM 1500, RAM 2500, RAM 3500, HEMI, CHARGER, DURANGO, DODGE and TRADESMAN on the doors, hoods and tailgates.
+- Seven models: Ram 1500, the 1995 Ram 1500, Ram 2500, Ram 3500, '07 Charger, Durango and the '79 Tradesman van.
+- 331 textures and 23 cars with new badges in total.
+
 ## [1.8.1] - 2026-12-22
 - **Fix: one car file was damaged.** The medium-distance Honda Civic (`blista2_mid`) of v1.8.0 had one broken part. Please update.
 - **Real Cadillac badges:** the official crest, V-Series badge, wreath and script on the Escalade, CTS-V, Fleetwood Brougham and Seville, in place of the drawn ones. The old Albany relief no longer shows through.
