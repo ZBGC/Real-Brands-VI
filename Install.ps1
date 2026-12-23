@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Brands VI v1.8.0. Add -IncludeRadio for the experimental radio stations.
+# Install.ps1 - Installs Real Brands VI v1.8.1. Add -IncludeRadio for the experimental radio stations.
 [CmdletBinding()]
 param([string]$RunnerDir, [switch]$IncludeRadio)
 $ErrorActionPreference = 'Stop'
@@ -65,7 +65,7 @@ if (-not $target) {
     if (-not $target) { throw 'Could not find vise_core.dll and plugins\vise-luau.asi in that folder. Install VISE 0.9.5+ first.' }
 }
 
-Write-Host "Installing Real Brands VI v1.8.0 (1,045 names + 319 textures: badges, ammo, jerseys and clothes) into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Brands VI v1.8.1 (1,045 names + 325 textures: badges, ammo, jerseys and clothes) into: $target" -ForegroundColor Cyan
 
 # 1. Install Luau scripts
 $scriptsDir = Join-Path $target 'scripts'
@@ -105,12 +105,12 @@ Copy-Item -Path (Join-Path $brandTexSrc '*') -Destination $brandTexDst -Recurse 
 $cnt = (Get-ChildItem -Path $brandTexDst -Recurse -Filter '*.dgtex').Count
 Write-Host "  [OK] Installed $cnt .dgtex overrides (car badges, ammo boxes, Miami jerseys and clothes)" -ForegroundColor Green
 
-# Car bodies with real Mercedes-Benz and Honda badges (loaded by vise-vfs.asi from mods\stream)
+# Car bodies with real badges (loaded by vise-vfs.asi from mods\stream)
 $carDst = Join-Path $target 'mods\stream\real-brands-cars'
 if (Test-Path -LiteralPath $carDst) { Remove-Item -LiteralPath $carDst -Recurse -Force }
 New-Item -ItemType Directory -Force -Path $carDst | Out-Null
 Copy-Item -Path (Join-Path $PSScriptRoot 'bin\mods\stream\real-brands-cars\*') -Destination $carDst -Force
-Write-Host "  [OK] Installed $(@(Get-ChildItem -LiteralPath $carDst -File).Count) car body files with Mercedes-Benz and Honda badges" -ForegroundColor Green
+Write-Host "  [OK] Installed $(@(Get-ChildItem -LiteralPath $carDst -File).Count) car body files with real badges" -ForegroundColor Green
 if (-not (Test-Path -LiteralPath (Join-Path $target 'plugins\vise-vfs.asi'))) {
     Write-Host '  NOTE: plugins\vise-vfs.asi is missing, so the new car badges will not show. Everything else works.' -ForegroundColor Yellow
 }
@@ -140,4 +140,4 @@ if (Test-Path -LiteralPath $oldMod) {
     Write-Host 'NOTE: mods\RealBrands_BySFXenzo.asi was detected. Rename it to .asi.disabled or remove it so it cannot crash.' -ForegroundColor Yellow
 }
 
-Write-Host 'Done! Start GTA VI and check vise.log for "[RealBrandsVI] v1.8.0 (full mode) loaded: 1045 brand/model label(s) overridden".' -ForegroundColor Green
+Write-Host 'Done! Start GTA VI and check vise.log for "[RealBrandsVI] v1.8.1 (full mode) loaded: 1045 brand/model label(s) overridden".' -ForegroundColor Green

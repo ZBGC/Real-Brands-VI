@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.8.1] - 2026-12-22
+- **Fix: one car file was damaged.** The medium-distance Honda Civic (`blista2_mid`) of v1.8.0 had one broken part. Please update.
+- **Real Cadillac badges:** the official crest, V-Series badge, wreath and script on the Escalade, CTS-V, Fleetwood Brougham and Seville, in place of the drawn ones. The old Albany relief no longer shows through.
+- **Lexus IS 300:** the Lexus emblem, LEXUS and IS 300 lettering in place of Emperor Sultan.
+- **Tesla Model S:** the Tesla T, TESLA and MODEL S lettering in place of Coil Raiden.
+- **Jaguar XE SV:** the leaper and Jaguar lettering on the grille, the trunk and the steering wheel in place of Ocelot.
+- **Lamborghini Urus:** the Lamborghini script and the real Urus badge on the sides. The white patch is gone.
+- **Official Chevrolet, Buick and Audi marks** in place of the drawn ones.
+- 325 textures and 16 cars with new badges in total.
+
 ## [1.8.0] - 2026-12-22
 - **Real brands on the clothes:** 122 new prints and 305 item and shop names, including Nike, Adidas, Versace, Gucci, Louis Vuitton, Ferragamo, Chanel, Tommy Hilfiger, Timberland, Nautica, FUBU, Supreme and Rolex.
 - **Real team jerseys:** 81 new textures for the Heat, Dolphins and Marlins with NBA, NFL and Nike marks.
