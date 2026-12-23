@@ -21,11 +21,25 @@ foreach ($rel in @('scripts\real_brands_vi.luau', 'scripts\lib\real_brands_vi_co
         Write-Host "Removed $p"
     }
 }
-foreach ($dirRel in @('mods\textures\real-brands', 'scripts\real_miami_radio')) {
+foreach ($dirRel in @('mods\textures\real-brands', 'mods\stream\real-brands-cars')) {
     $d = Join-Path $target $dirRel
     if (Test-Path -LiteralPath $d) {
         Remove-Item -LiteralPath $d -Recurse -Force
         Write-Host "Removed $d"
     }
+}
+# The radio's own files go; songs you added stay
+$radioDir = Join-Path $target 'scripts\real_miami_radio'
+$radioSrc = Join-Path $PSScriptRoot 'optional\real-miami-radio\scripts\real_miami_radio'
+if ((Test-Path -LiteralPath $radioDir) -and (Test-Path -LiteralPath $radioSrc)) {
+    $radioSrc = (Resolve-Path -LiteralPath $radioSrc).Path
+    foreach ($f in @(Get-ChildItem -LiteralPath $radioSrc -Recurse -File)) {
+        $p = Join-Path $radioDir $f.FullName.Substring($radioSrc.Length + 1)
+        if (Test-Path -LiteralPath $p) { Remove-Item -LiteralPath $p -Force }
+    }
+    foreach ($d in @(Get-ChildItem -LiteralPath $radioDir -Recurse -Directory | Sort-Object { $_.FullName.Length } -Descending) + @(Get-Item -LiteralPath $radioDir)) {
+        if (-not (Get-ChildItem -LiteralPath $d.FullName -Force)) { Remove-Item -LiteralPath $d.FullName -Force }
+    }
+    if (Test-Path -LiteralPath $radioDir) { Write-Host "Your own songs are still in $radioDir" -ForegroundColor Yellow }
 }
 Write-Host 'Uninstall complete.' -ForegroundColor Green

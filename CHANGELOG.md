@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.8.0] - 2026-12-22
+- **Real brands on the clothes:** 122 new prints and 305 item and shop names, including Nike, Adidas, Versace, Gucci, Louis Vuitton, Ferragamo, Chanel, Tommy Hilfiger, Timberland, Nautica, FUBU, Supreme and Rolex.
+- **Real team jerseys:** 81 new textures for the Heat, Dolphins and Marlins with NBA, NFL and Nike marks.
+- **Mercedes-Benz stars** on five cars and **Honda badges** on three, as 3D parts.
+- **Fix:** small broken blocks in some pictures.
+- New switch `clothes_and_shops` in the settings file.
+- The installer adds and removes the new `mods\stream\real-brands-cars` folder.
+
 ## [1.7.0] - 2026-12-22
 - **Full vehicle names on the map and in prompts** ("Dinka Enduro" is now "Honda XL250"): 382 names.
 - **Desert Eagle .50 AE** for the Fairview Kalinga .50 and its special versions, and real names for 22 more guns.
