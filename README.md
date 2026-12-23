@@ -1,4 +1,4 @@
-# Real Brands VI v1.8.2 (1,045 Real Car, Gun and Clothing Names + 331 Textures)
+# Real Brands VI v1.8.3 (1,155 Real Car, Gun and Clothing Names + 358 Textures)
 
 ![Real Brands VI](docs/banner.jpg)
 
@@ -14,7 +14,7 @@ Part of the **Real Miami Suite**:
 - [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(517 real names on the map and real logo pins)*
 - [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(2,012 real road sign models, real storefronts, gas stations and banks, 197 police and civic car decals, billboards and Florida plates)*
 - [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(all 18 phone apps with their real names and icons, plus Miami wallpapers)*
-- **Real-Brands-VI** *(this repo: 1,045 names, 331 textures and 23 cars with new badges)*
+- **Real-Brands-VI** *(this repo: 1,155 names, 358 textures and 31 cars with new badges)*
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
 
 ---
@@ -29,6 +29,18 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 - Cleanly restores all stock labels on script unload.
 
 ---
+
+## New in v1.8.3
+
+- **Real Toyota badge on the Karin cars:** the official Toyota emblem and TOYOTA lettering on the RAV4, Camry, Tundra, Aristo, AE86, Hilux and Sienna, on the nose, the tail and the steering wheel, in place of the "K".
+- **Real Volkswagen badge on the Jetta** in place of "BF".
+- **The Ford oval is now real in relief too:** 17 engravings redone, so "Vapid" no longer shows through the blue oval on the Expedition, F-150, Explorer, Mustang, Bronco, Transit and the others.
+- **This season's Miami Heat jerseys:** the official City Edition script with Antetokounmpo 7 and Adebayo 13, on black, white and pink, with matching shorts.
+- **The official Marlins "Retrowave" jersey:** the real MIAMI lettering, fitted across the buttons, so the odd "a" is gone.
+- **Clothes on hangers and mannequins** in the Nike store show the Heat, Dolphins and Marlins as well.
+- **110 more clothing names:** nothing in the shops is called Eris any more, and team, city and brand names match the prints.
+- **Fix:** close-up badges could flicker or vanish on some cars. All 94 car files have been made again.
+- 358 textures and 31 cars with new badges in total.
 
 ## New in v1.8.2
 
@@ -52,7 +64,7 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 ![Real brands on the clothes](docs/preview_v180_clothes.png)
 ![Real badges and jerseys](docs/preview_v180_badges.png)
 
-- **Real brands on the clothes:** 122 new prints and 305 item and shop names. The real logos sit where the made-up ones were, in the same size and ink.
+- **Real brands on the clothes:** 122 new prints and 415 item and shop names. The real logos sit where the made-up ones were, in the same size and ink.
 - **Real team jerseys:** Miami Heat, Dolphins and Marlins kits with their real logos, NBA and NFL marks and the Nike swoosh, in the stores, at the arena and on people in the street. 81 textures.
 - **Mercedes-Benz stars** on the Dubsta, both Schafters, the XLS and the Spritz, and **Honda badges** on the Sugoi, Chavos XS and Blista, as real 3D parts of the cars.
 - **Fix:** some pictures had small broken blocks in them.
@@ -91,7 +103,7 @@ Rebrands **every vehicle HUD & shop manufacturer name** in the game:
 Short names while driving (Camry, Charger, Mustang, Urus, 911, SF90 Stradale, Expedition, F-150 Raptor and more) and full names on the map (Honda XL250, '90 Nissan Skyline GT-R, '65 Buick Riviera, '72 Chevrolet El Camino and more).
 
 ### 3. Clothes and shops: `clothes_and_shops`
-305 item and shop names, such as Nike Air Max 90, Air Jordan 1 High and Versace. The pictures are in `mods\textures\real-brands\streetwear\` and `jerseys\`.
+415 item and shop names, such as Nike Air Max 90, Air Jordan 1 High and Versace. The pictures are in `mods\textures\real-brands\streetwear\` and `jerseys\`.
 
 ### 4. Real Miami Radio (experimental, off by default)
 **v1.5.1 could crash the game while loading.** The crash came right after the five radio stations were added, and stopped when only the radio script was turned off. Since v1.5.2 the radio is not installed unless you ask for it, and installing v1.5.2 turns off a copy left by v1.5.1. Your music files are kept.
@@ -109,9 +121,9 @@ To try it anyway, run this in the extracted folder: `Install.bat -IncludeRadio`.
 ## Installation
 1. Close the game.
 2. If you previously installed `mods\RealBrands_BySFXenzo.asi`, **remove or rename it to `RealBrands_BySFXenzo.asi.disabled`** so it does not conflict or crash.
-3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA, installs the script, 331 `.dgtex` badges, ammo boxes, jerseys and clothes and the 23 cars, and verifies the `data\ttdb` junction).
+3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA, installs the script, 358 `.dgtex` badges, ammo boxes, jerseys and clothes and the 31 cars, and verifies the `data\ttdb` junction).
    - *Want modular control?* Delete any subfolder inside `mods\textures\real-brands\` (`badges\`, `ammo\`, `jerseys\`, `streetwear\`, or any individual car brand folder). Delete `mods\stream\real-brands-cars\` to get the game's car badges back. Delete `mods\stream\real-brands-cars\` to get the game's car badges back.
-4. Launch GTA VI. `vise.log` shows a `[RealBrandsVI] v1.8.2` line with 1045 labels.
+4. Launch GTA VI. `vise.log` shows a `[RealBrandsVI] v1.8.3` line with 1045 labels.
 
 ---
 

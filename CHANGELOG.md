@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.8.3] - 2026-12-23
+- **Real Toyota badge on the Karin cars:** the official Toyota emblem and TOYOTA lettering on the RAV4, Camry, Tundra, Aristo, AE86, Hilux and Sienna, on the nose, the tail and the steering wheel, in place of the "K".
+- **Real Volkswagen badge on the Jetta** in place of "BF".
+- **The Ford oval is now real in relief too:** 17 engravings redone, so "Vapid" no longer shows through the blue oval on the Expedition, F-150, Explorer, Mustang, Bronco, Transit and the others.
+- **This season's Miami Heat jerseys:** the official City Edition script with Antetokounmpo 7 and Adebayo 13, on black, white and pink, with matching shorts.
+- **The official Marlins "Retrowave" jersey:** the real MIAMI lettering, fitted across the buttons, so the odd "a" is gone.
+- **Clothes on hangers and mannequins** in the Nike store show the Heat, Dolphins and Marlins as well.
+- **110 more clothing names:** nothing in the shops is called Eris any more, and team, city and brand names match the prints.
+- **Fix:** close-up badges could flicker or vanish on some cars. All 94 car files have been made again.
+- 358 textures and 31 cars with new badges in total.
+
 ## [1.8.2] - 2026-12-23
 - **Real Ram badge on the Dodge and Ram trucks:** the real shield with the ram's head on the grille, tailgate, hood and steering wheel, in place of the bull. Its raised shape is real too, so the bull no longer shows through.
 - **Real lettering in chrome:** RAM 1500, RAM 2500, RAM 3500, HEMI, CHARGER, DURANGO, DODGE and TRADESMAN on the doors, hoods and tailgates.
