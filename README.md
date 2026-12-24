@@ -1,4 +1,4 @@
-# Real Brands VI v1.8.3 (1,155 Real Car, Gun and Clothing Names + 358 Textures)
+# Real Brands VI v1.9.0 (1,123 Real Car, Gun and Clothing Names + 744 Textures)
 
 ![Real Brands VI](docs/banner.jpg)
 
@@ -14,7 +14,7 @@ Part of the **Real Miami Suite**:
 - [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(517 real names on the map and real logo pins)*
 - [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(2,012 real road sign models, real storefronts, gas stations and banks, 197 police and civic car decals, billboards and Florida plates)*
 - [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(all 18 phone apps with their real names and icons, plus Miami wallpapers)*
-- **Real-Brands-VI** *(this repo: 1,155 names, 358 textures and 31 cars with new badges)*
+- **Real-Brands-VI** *(this repo: 1,123 names, 744 textures and 36 cars with new badges)*
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
 
 ---
@@ -29,6 +29,20 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 - Cleanly restores all stock labels on script unload.
 
 ---
+
+## New in v1.9.0
+
+![New in v1.9.0](docs/whats_new.jpg)
+![Real wheel caps](docs/preview_v190_wheel_caps.jpg)
+![Real prints on the clothes](docs/preview_v190_prints.jpg)
+
+- **Audi rings on the Audis:** the RS3, A7 and RS5 wear the four rings on the nose, the tail and the steering wheel, instead of four chevrons.
+- **Porsche:** the crest now fills its badge on every Porsche, with matching relief, and the Macan says Macan and PORSCHE on the back.
+- **Chevrolet bow tie** on the Impala, and the **Jaguar leaper** on the grille of the XE SV, which was an empty disc.
+- **114 wheel caps with 33 real makers:** Audi, BMW, Volkswagen, Mercedes-Benz, Porsche, Ferrari, Lamborghini, Bentley, Land Rover, Jaguar, Mini, Tesla, Toyota, Lexus, Honda, Nissan, Infiniti, Hyundai, Mitsubishi, Suzuki, Ford, Chevrolet, Dodge, Ram, Jeep, Buick, Cadillac, Chrysler and more.
+- **More than 260 prints on the clothes** redone from the official logos: Nike, Adidas, the Heat, the Dolphins and the Marlins, Lacoste, The North Face, Supreme, Wrangler, Mitchell & Ness and others, on shirts, shorts, caps, shoe tongues and boxes.
+- **Fix:** long metal spikes on some pickups and Mercedes. The new badges had more corners than the game's own parts. All 94 car files are rebuilt so that no part has more than the original.
+- Clothes by Ferragamo now match the signs of the shops.
 
 ## New in v1.8.3
 
@@ -60,7 +74,6 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 
 ## New in v1.8.0
 
-![New in v1.8.0](docs/whats_new.jpg)
 ![Real brands on the clothes](docs/preview_v180_clothes.png)
 ![Real badges and jerseys](docs/preview_v180_badges.png)
 
@@ -121,9 +134,9 @@ To try it anyway, run this in the extracted folder: `Install.bat -IncludeRadio`.
 ## Installation
 1. Close the game.
 2. If you previously installed `mods\RealBrands_BySFXenzo.asi`, **remove or rename it to `RealBrands_BySFXenzo.asi.disabled`** so it does not conflict or crash.
-3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA, installs the script, 358 `.dgtex` badges, ammo boxes, jerseys and clothes and the 31 cars, and verifies the `data\ttdb` junction).
+3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA, installs the script, 744 `.dgtex` badges, ammo boxes, jerseys and clothes and the 31 cars, and verifies the `data\ttdb` junction).
    - *Want modular control?* Delete any subfolder inside `mods\textures\real-brands\` (`badges\`, `ammo\`, `jerseys\`, `streetwear\`, or any individual car brand folder). Delete `mods\stream\real-brands-cars\` to get the game's car badges back. Delete `mods\stream\real-brands-cars\` to get the game's car badges back.
-4. Launch GTA VI. `vise.log` shows a `[RealBrandsVI] v1.8.3` line with 1045 labels.
+4. Launch GTA VI. `vise.log` shows a `[RealBrandsVI] v1.9.0` line with 1045 labels.
 
 ---
 

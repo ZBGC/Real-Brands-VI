@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.9.0] - 2026-12-23
+- **Audi rings on the Audis:** the RS3, A7 and RS5 wear the four rings on the nose, the tail and the steering wheel, instead of four chevrons.
+- **Porsche:** the crest now fills its badge on every Porsche, with matching relief, and the Macan says Macan and PORSCHE on the back.
+- **Chevrolet bow tie** on the Impala, and the **Jaguar leaper** on the grille of the XE SV, which was an empty disc.
+- **114 wheel caps with 33 real makers:** Audi, BMW, Volkswagen, Mercedes-Benz, Porsche, Ferrari, Lamborghini, Bentley, Land Rover, Jaguar, Mini, Tesla, Toyota, Lexus, Honda, Nissan, Infiniti, Hyundai, Mitsubishi, Suzuki, Ford, Chevrolet, Dodge, Ram, Jeep, Buick, Cadillac, Chrysler and more.
+- **More than 260 prints on the clothes** redone from the official logos: Nike, Adidas, the Heat, the Dolphins and the Marlins, Lacoste, The North Face, Supreme, Wrangler, Mitchell & Ness and others, on shirts, shorts, caps, shoe tongues and boxes.
+- **Fix:** long metal spikes on some pickups and Mercedes. The new badges had more corners than the game's own parts. All 94 car files are rebuilt so that no part has more than the original.
+- Clothes by Ferragamo now match the signs of the shops.
+
 ## [1.8.3] - 2026-12-23
 - **Real Toyota badge on the Karin cars:** the official Toyota emblem and TOYOTA lettering on the RAV4, Camry, Tundra, Aristo, AE86, Hilux and Sienna, on the nose, the tail and the steering wheel, in place of the "K".
 - **Real Volkswagen badge on the Jetta** in place of "BF".

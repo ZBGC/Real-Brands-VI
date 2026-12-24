@@ -1,11 +1,11 @@
 --!strict
--- Real Brands VI v1.8.3
+-- Real Brands VI v1.9.0
 -- Real vehicle makes and models, full vehicle names on the map, and real firearm names, shown through
 -- VISE's text functions, plus native .dgtex car badges, a Chevrolet gauge cluster, ammo boxes, Miami
 -- sports jerseys and real streetwear and luxury clothing textures.
 -- License: MIT
 
-local VERSION = "1.8.3"
+local VERSION = "1.9.0"
 local TAG = "[RealBrandsVI] "
 
 local ok_cfg, Config = pcall(require, "real_brands_vi_config")
@@ -38,6 +38,7 @@ local CATEGORY_ORDER = {
     "clothes_and_shops",
     "vehicle_names",
     "vehicle_info_names",
+    "souvenir_clothes",
 }
 
 -- These go to the gameui store first, so the native store keeps room for other mods.

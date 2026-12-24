@@ -1,4 +1,4 @@
-# Install.ps1 - Installs Real Brands VI v1.8.3. Add -IncludeRadio for the experimental radio stations.
+# Install.ps1 - Installs Real Brands VI v1.9.0. Add -IncludeRadio for the experimental radio stations.
 [CmdletBinding()]
 param([string]$RunnerDir, [switch]$IncludeRadio)
 $ErrorActionPreference = 'Stop'
@@ -65,7 +65,7 @@ if (-not $target) {
     if (-not $target) { throw 'Could not find vise_core.dll and plugins\vise-luau.asi in that folder. Install VISE 0.9.5+ first.' }
 }
 
-Write-Host "Installing Real Brands VI v1.8.3 (1,155 names + 358 textures: badges, ammo, jerseys and clothes) into: $target" -ForegroundColor Cyan
+Write-Host "Installing Real Brands VI v1.9.0 (1,123 names + 744 textures: badges, ammo, jerseys and clothes) into: $target" -ForegroundColor Cyan
 
 # 1. Install Luau scripts
 $scriptsDir = Join-Path $target 'scripts'
@@ -140,4 +140,18 @@ if (Test-Path -LiteralPath $oldMod) {
     Write-Host 'NOTE: mods\RealBrands_BySFXenzo.asi was detected. Rename it to .asi.disabled or remove it so it cannot crash.' -ForegroundColor Yellow
 }
 
-Write-Host 'Done! Start GTA VI and check vise.log for "[RealBrandsVI] v1.8.3 (full mode) loaded: 1155 brand/model label(s) overridden".' -ForegroundColor Green
+# Windows checks every new file the first time a program opens it. The game reads all pictures while it starts, and that
+# check made the first start so slow that no picture showed up. Opening them all once here gets it done before the game runs.
+$pictures = @([System.IO.Directory]::GetFiles((Join-Path $target 'mods\textures'), '*.dgtex', [System.IO.SearchOption]::AllDirectories))
+Write-Host "Preparing $($pictures.Count) pictures, so the game shows them on the first start (can take a minute) ..." -ForegroundColor Cyan
+$workers = [runspacefactory]::CreateRunspacePool(1, 4); $workers.Open()
+$jobs = foreach ($part in 0..3) {
+    $ps = [powershell]::Create(); $ps.RunspacePool = $workers
+    [void]$ps.AddScript({ param($all, $part) for ($i = $part; $i -lt $all.Count; $i += 4) { try { [void][System.IO.File]::ReadAllBytes($all[$i]) } catch {} } }).AddArgument($pictures).AddArgument($part)
+    [pscustomobject]@{ Shell = $ps; Handle = $ps.BeginInvoke() }
+}
+foreach ($job in $jobs) { [void]$job.Shell.EndInvoke($job.Handle); $job.Shell.Dispose() }
+$workers.Close()
+Write-Host '  [OK] Pictures ready' -ForegroundColor Green
+
+Write-Host 'Done! Start GTA VI and check vise.log for "[RealBrandsVI] v1.9.0 (full mode) loaded: 1123 brand/model label(s) overridden".' -ForegroundColor Green
