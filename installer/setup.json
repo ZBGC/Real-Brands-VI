@@ -1,0 +1,59 @@
+{
+ "id": "Real Brands VI",
+ "title": "Real Brands VI",
+ "version": "1.9.1",
+ "whole": false,
+ "done": "Done. Start the game to see everything.",
+ "parts": [
+  {
+   "id": "cars",
+   "name": "Car badges",
+   "needs": [
+    "vise-vfs.asi",
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/stream/real-brands-cars",
+    "mods/textures/real-brands/badges"
+   ],
+   "files": [],
+   "count": 335,
+   "bytes": 654158384
+  },
+  {
+   "id": "clothes",
+   "name": "Clothes, jerseys and ammo",
+   "needs": [
+    "vise-textures.asi"
+   ],
+   "folders": [
+    "mods/textures/real-brands/streetwear",
+    "mods/textures/real-brands/jerseys",
+    "mods/textures/real-brands/ammo"
+   ],
+   "files": [],
+   "count": 513,
+   "bytes": 273740288
+  },
+  {
+   "id": "names",
+   "name": "Car, gun and clothing names",
+   "names": true,
+   "needs": [
+    "vise-luau.asi"
+   ],
+   "folders": [],
+   "files": [
+    "scripts/lib/real_brands_vi_*.luau",
+    "scripts/real_brands_vi.luau"
+   ],
+   "count": 2,
+   "bytes": 120906
+  }
+ ],
+ "roots": [
+  "mods/textures/real-brands"
+ ],
+ "old": [],
+ "radio": true
+}

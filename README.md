@@ -1,4 +1,4 @@
-# Real Brands VI v1.9.0 (1,123 Real Car, Gun and Clothing Names + 744 Textures)
+# Real Brands VI v1.9.1 (1,123 Real Car, Gun and Clothing Names + 744 Textures)
 
 ![Real Brands VI](docs/banner.jpg)
 
@@ -30,9 +30,17 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 
 ---
 
+## New in v1.9.1
+
+
+- **Fix: metal shards on cars.** The badges of the Ram pickups, some Mercedes, the Cadillac Escalade and Seville, the Dodge Charger and others could tear apart into long shards. Every badge now carries the data that ties it to its part of the car, as in the game's own files. All 104 car files are rebuilt and compared with the game's.
+- **Fix: missing names with VISE 0.9.9.** That version counts every clothing name twice, so 228 map names of Real South Florida found no place. The clothing names now go in last, and all names fit again.
+- **Fix: scrambled parts** in two car files (Karin Sultan and Albany Primo).
+- **Clothing prints take a quarter of the space.** VISE loads at most 1,024 MB of pictures for all mods together. 366 prints are now 512 pixels wide, as many of the game's own. The jerseys keep their full size.
+- **New installer:** one window with Install, Update and Uninstall.
+
 ## New in v1.9.0
 
-![New in v1.9.0](docs/whats_new.jpg)
 ![Real wheel caps](docs/preview_v190_wheel_caps.jpg)
 ![Real prints on the clothes](docs/preview_v190_prints.jpg)
 
@@ -133,15 +141,17 @@ To try it anyway, run this in the extracted folder: `Install.bat -IncludeRadio`.
 
 ## Installation
 1. Close the game.
-2. If you previously installed `mods\RealBrands_BySFXenzo.asi`, **remove or rename it to `RealBrands_BySFXenzo.asi.disabled`** so it does not conflict or crash.
-3. Extract the release `.zip` anywhere and double-click **`Install.bat`** (auto-detects VODKA, installs the script, 744 `.dgtex` badges, ammo boxes, jerseys and clothes and the 31 cars, and verifies the `data\ttdb` junction).
-   - *Want modular control?* Delete any subfolder inside `mods\textures\real-brands\` (`badges\`, `ammo\`, `jerseys\`, `streetwear\`, or any individual car brand folder). Delete `mods\stream\real-brands-cars\` to get the game's car badges back. Delete `mods\stream\real-brands-cars\` to get the game's car badges back.
-4. Launch GTA VI. `vise.log` shows a `[RealBrandsVI] v1.9.0` line with 1045 labels.
+2. Extract the zip into a folder and double-click **`Install.bat`**.
+3. Press **Install** (or **Update** if an older version is there), then start the game.
+
+To remove the mod, open `Install.bat` again and press **Uninstall**. No game file is changed.
+
+If you used the old mod `mods\RealBrands_BySFXenzo.asi`, remove it first. It can crash the game.
 
 ---
 
 ## Uninstall
-Double-click **`Uninstall.bat`**.
+Open `Install.bat` and press **Uninstall**.
 
 ---
 

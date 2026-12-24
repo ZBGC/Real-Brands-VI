@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.1] - 2026-12-24
+- **Fix: metal shards on cars.** The badges of the Ram pickups, some Mercedes, the Cadillac Escalade and Seville, the Dodge Charger and others could tear apart into long shards. Every badge now carries the data that ties it to its part of the car, as in the game's own files. All 104 car files are rebuilt and compared with the game's.
+- **Fix: missing names with VISE 0.9.9.** That version counts every clothing name twice, so 228 map names of Real South Florida found no place. The clothing names now go in last, and all names fit again.
+- **Fix: scrambled parts** in two car files (Karin Sultan and Albany Primo).
+- **Clothing prints take a quarter of the space.** VISE loads at most 1,024 MB of pictures for all mods together. 366 prints are now 512 pixels wide, as many of the game's own. The jerseys keep their full size.
+- **New installer:** one window with Install, Update and Uninstall.
+
 ## [1.9.0] - 2026-12-23
 - **Audi rings on the Audis:** the RS3, A7 and RS5 wear the four rings on the nose, the tail and the steering wheel, instead of four chevrons.
 - **Porsche:** the crest now fills its badge on every Porsche, with matching relief, and the Macan says Macan and PORSCHE on the back.
