@@ -190,3 +190,5 @@ Open `Install.bat` and press **Uninstall**.
 
 ## License
 MIT License for the scripts, see [LICENSE](LICENSE). The car files are edited versions of the game's own files, so parts of them belong to Rockstar Games. Real-world vehicle and firearm trademarks belong to their respective owners; for non-commercial offline single-player immersion only.
+
+portwatch-verify-p3gyi7ztprsy
