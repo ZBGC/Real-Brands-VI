@@ -1,4 +1,4 @@
-# Real Brands VI v1.9.2 (1,123 Real Car, Gun and Clothing Names + 850 Textures)
+# Real Brands VI v1.10.0 (1,123 Real Car, Gun and Clothing Names + 1,106 Textures)
 
 ![Real Brands VI](docs/banner.jpg)
 
@@ -14,6 +14,7 @@ Part of the **Real Miami Suite**:
 - [Real-South-Florida](https://github.com/ZBGC/Real-South-Florida) *(517 real names on the map and real logo pins)*
 - [Real-Miami-Signage](https://github.com/ZBGC/Real-Miami-Signage) *(2,012 real road sign models, real storefronts, gas stations and banks, 197 police and civic car decals, billboards and Florida plates)*
 - [Real-Apps-VI](https://github.com/ZBGC/Real-Apps-VI) *(all 18 phone apps with their real names and icons, plus Miami wallpapers)*
+- [Real-iPhone](https://github.com/ZBGC/Real-iPhone) *(the phone as an iPhone 18 Pro, with the official apps)*
 - **Real-Brands-VI** *(this repo: 1,123 names, 744 textures and 36 cars with new badges)*
 - [Real-Florida-Overhaul](https://github.com/ZBGC/Real-Florida-Overhaul) *(All-in-One installer bundling all 4 mods)*
 
@@ -30,9 +31,21 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 
 ---
 
+## New in v1.10.0
+
+![New in v1.10.0](docs/whats_new.jpg)
+
+- **Nike on the shoes themselves:** the pointed mark on the side is gone. Air Force 1, Air Jordan 1 and Air Max shapes carry the real swoosh, in the colors each pair already had, with NIKE on soles, straps and heels. The sneaker on the shop shelves is done too. A few men's and children's pairs still have the old mark, because their pictures cannot be replaced yet.
+- **Soft drinks:** Coca-Cola, Diet Coke, Sprite, Fanta, Pepsi, Dr Pepper, Monster, Red Bull, Gatorade, Inca Kola, A&W, Evian and Tropicana on cans, bottles and packs.
+- **Vending machines:** Coca-Cola, Sprite and Evian machines with the right buttons, and snack machines filled with real snacks. The soda fountain and the parasols match.
+- **Beer and spirits:** Budweiser, Coors Light, Corona, Heineken, Guinness, Beck's, Peroni, Red Stripe, Sapporo, Presidente, Jack Daniel's, Bacardi and Absolut, on bottles, cans, packs, coasters and signs.
+- **Snacks and groceries:** Lay's, Cheetos, Cheez-It, Tostitos, Hershey's, Snickers, Reese's, Campbell's, Heinz and Goya.
+- **Cigarettes:** Marlboro, Camel and Lucky Strike, in the packs, the shop displays and the machine.
+- **Fast-food cups** of Burger King, Taco Bell, Popeyes, Arby's, Checkers and Pollo Tropical, and Big Gulp at 7-Eleven.
+- **Shop names:** the two big sodas are called Coca-Cola and Sprite in the stores.
+
 ## New in v1.9.2
 
-![New in v1.9.2](docs/whats_new.jpg)
 
 - **80 stickers on cars, vans, trucks and boats** with the real brands: Honda, Toyota, Nissan, Mitsubishi, Chevrolet, Dodge, Cadillac, Buick, Lexus, Subaru, Audi, Volkswagen, Bugatti, Koenigsegg, Lamborghini, Maserati, Aston Martin, Ducati, Kawasaki, Suzuki, Harley-Davidson, Sprite, Walgreens, Starbucks, GEICO, AmeriGas, USPS, FPL, Hilton and Miami Seaquarium.
 - **Tour buses** say Big Bus Miami Tours.

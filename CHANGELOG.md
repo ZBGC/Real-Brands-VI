@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.10.0] - 2026-12-24
+- **Nike on the shoes themselves:** the pointed mark on the side is gone. Air Force 1, Air Jordan 1 and Air Max shapes carry the real swoosh, in the colors each pair already had, with NIKE on soles, straps and heels. The sneaker on the shop shelves is done too. A few men's and children's pairs still have the old mark, because their pictures cannot be replaced yet.
+- **Soft drinks:** Coca-Cola, Diet Coke, Sprite, Fanta, Pepsi, Dr Pepper, Monster, Red Bull, Gatorade, Inca Kola, A&W, Evian and Tropicana on cans, bottles and packs.
+- **Vending machines:** Coca-Cola, Sprite and Evian machines with the right buttons, and snack machines filled with real snacks. The soda fountain and the parasols match.
+- **Beer and spirits:** Budweiser, Coors Light, Corona, Heineken, Guinness, Beck's, Peroni, Red Stripe, Sapporo, Presidente, Jack Daniel's, Bacardi and Absolut, on bottles, cans, packs, coasters and signs.
+- **Snacks and groceries:** Lay's, Cheetos, Cheez-It, Tostitos, Hershey's, Snickers, Reese's, Campbell's, Heinz and Goya.
+- **Cigarettes:** Marlboro, Camel and Lucky Strike, in the packs, the shop displays and the machine.
+- **Fast-food cups** of Burger King, Taco Bell, Popeyes, Arby's, Checkers and Pollo Tropical, and Big Gulp at 7-Eleven.
+- **Shop names:** the two big sodas are called Coca-Cola and Sprite in the stores.
+
 ## [1.9.2] - 2026-12-24
 - **80 stickers on cars, vans, trucks and boats** with the real brands: Honda, Toyota, Nissan, Mitsubishi, Chevrolet, Dodge, Cadillac, Buick, Lexus, Subaru, Audi, Volkswagen, Bugatti, Koenigsegg, Lamborghini, Maserati, Aston Martin, Ducati, Kawasaki, Suzuki, Harley-Davidson, Sprite, Walgreens, Starbucks, GEICO, AmeriGas, USPS, FPL, Hilton and Miami Seaquarium.
 - **Tour buses** say Big Bus Miami Tours.
