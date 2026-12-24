@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.9.2] - 2026-12-24
+- **80 stickers on cars, vans, trucks and boats** with the real brands: Honda, Toyota, Nissan, Mitsubishi, Chevrolet, Dodge, Cadillac, Buick, Lexus, Subaru, Audi, Volkswagen, Bugatti, Koenigsegg, Lamborghini, Maserati, Aston Martin, Ducati, Kawasaki, Suzuki, Harley-Davidson, Sprite, Walgreens, Starbucks, GEICO, AmeriGas, USPS, FPL, Hilton and Miami Seaquarium.
+- **Tour buses** say Big Bus Miami Tours.
+- **Clothes on the hangers:** Miami Heat, Dolphins, Marlins, Inter Miami, Lakers, Dodgers and New York instead of the made-up teams, and Adidas prints on the Adidas shirts.
+- **Food bags** of Burger King, Taco Bell, Arby's and Checkers.
+- **Toyota Sienna:** the badge on the back sat over an open hole. The hole is closed.
+- **Buick:** the old maker's name is gone from the back of the Skylark, the Reatta and the Regal.
+
 ## [1.9.1] - 2026-12-24
 - **Fix: metal shards on cars.** The badges of the Ram pickups, some Mercedes, the Cadillac Escalade and Seville, the Dodge Charger and others could tear apart into long shards. Every badge now carries the data that ties it to its part of the car, as in the game's own files. All 104 car files are rebuilt and compared with the game's.
 - **Fix: missing names with VISE 0.9.9.** That version counts every clothing name twice, so 228 map names of Real South Florida found no place. The clothing names now go in last, and all names fit again.

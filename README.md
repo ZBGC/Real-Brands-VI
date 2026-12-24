@@ -1,4 +1,4 @@
-# Real Brands VI v1.9.1 (1,123 Real Car, Gun and Clothing Names + 744 Textures)
+# Real Brands VI v1.9.2 (1,123 Real Car, Gun and Clothing Names + 850 Textures)
 
 ![Real Brands VI](docs/banner.jpg)
 
@@ -29,6 +29,17 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 - Cleanly restores all stock labels on script unload.
 
 ---
+
+## New in v1.9.2
+
+![New in v1.9.2](docs/whats_new.jpg)
+
+- **80 stickers on cars, vans, trucks and boats** with the real brands: Honda, Toyota, Nissan, Mitsubishi, Chevrolet, Dodge, Cadillac, Buick, Lexus, Subaru, Audi, Volkswagen, Bugatti, Koenigsegg, Lamborghini, Maserati, Aston Martin, Ducati, Kawasaki, Suzuki, Harley-Davidson, Sprite, Walgreens, Starbucks, GEICO, AmeriGas, USPS, FPL, Hilton and Miami Seaquarium.
+- **Tour buses** say Big Bus Miami Tours.
+- **Clothes on the hangers:** Miami Heat, Dolphins, Marlins, Inter Miami, Lakers, Dodgers and New York instead of the made-up teams, and Adidas prints on the Adidas shirts.
+- **Food bags** of Burger King, Taco Bell, Arby's and Checkers.
+- **Toyota Sienna:** the badge on the back sat over an open hole. The hole is closed.
+- **Buick:** the old maker's name is gone from the back of the Skylark, the Reatta and the Regal.
 
 ## New in v1.9.1
 

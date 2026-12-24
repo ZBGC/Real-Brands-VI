@@ -1,7 +1,7 @@
 {
  "id": "Real Brands VI",
  "title": "Real Brands VI",
- "version": "1.9.1",
+ "version": "1.9.2",
  "whole": false,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -14,26 +14,28 @@
    ],
    "folders": [
     "mods/stream/real-brands-cars",
-    "mods/textures/real-brands/badges"
+    "mods/textures/real-brands/badges",
+    "mods/textures/real-brands/vehicles"
    ],
    "files": [],
-   "count": 335,
-   "bytes": 654158384
+   "count": 425,
+   "bytes": 728142480
   },
   {
    "id": "clothes",
-   "name": "Clothes, jerseys and ammo",
+   "name": "Clothes, jerseys, food and ammo",
    "needs": [
     "vise-textures.asi"
    ],
    "folders": [
     "mods/textures/real-brands/streetwear",
     "mods/textures/real-brands/jerseys",
+    "mods/textures/real-brands/food",
     "mods/textures/real-brands/ammo"
    ],
    "files": [],
-   "count": 513,
-   "bytes": 273740288
+   "count": 535,
+   "bytes": 288710144
   },
   {
    "id": "names",
