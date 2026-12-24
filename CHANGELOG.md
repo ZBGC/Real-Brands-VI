@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.11.0] - 2026-12-24
+- **Men's Nike Dunks and high tops** carry the swoosh on the side now, like the women's pairs.
+- **Car badges in the right light:** 1,498 badge parts on 110 car files reflect the sun from the same side as the rest of the car.
+- **Shop prompts and menu headings** use the real clothing and shoe names, not only the lists.
+- **Louis Vuitton windows** at Sawgrass Mills with the colorful monogram and a new bag advert.
+- **The installer finds Tequila** as well as VODKA, and the folder it is started from.
+
 ## [1.10.0] - 2026-12-24
 - **Nike on the shoes themselves:** the pointed mark on the side is gone. Air Force 1, Air Jordan 1 and Air Max shapes carry the real swoosh, in the colors each pair already had, with NIKE on soles, straps and heels. The sneaker on the shop shelves is done too. A few men's and children's pairs still have the old mark, because their pictures cannot be replaced yet.
 - **Soft drinks:** Coca-Cola, Diet Coke, Sprite, Fanta, Pepsi, Dr Pepper, Monster, Red Bull, Gatorade, Inca Kola, A&W, Evian and Tropicana on cans, bottles and packs.

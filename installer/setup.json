@@ -1,7 +1,7 @@
 {
  "id": "Real Brands VI",
  "title": "Real Brands VI",
- "version": "1.10.0",
+ "version": "1.11.0",
  "whole": false,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -25,9 +25,11 @@
    "id": "clothes",
    "name": "Clothes, shoes, drinks and snacks",
    "needs": [
+    "vise-vfs.asi",
     "vise-textures.asi"
    ],
    "folders": [
+    "mods/stream/real-brands-shoes",
     "mods/textures/real-brands/streetwear",
     "mods/textures/real-brands/jerseys",
     "mods/textures/real-brands/shoes",
@@ -37,8 +39,8 @@
     "mods/textures/real-brands/ammo"
    ],
    "files": [],
-   "count": 791,
-   "bytes": 360308224
+   "count": 794,
+   "bytes": 363062816
   },
   {
    "id": "names",
