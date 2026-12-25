@@ -1,7 +1,7 @@
 {
  "id": "Real Brands VI",
  "title": "Real Brands VI",
- "version": "1.11.0",
+ "version": "1.11.1",
  "whole": false,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -18,8 +18,8 @@
     "mods/textures/real-brands/vehicles"
    ],
    "files": [],
-   "count": 425,
-   "bytes": 728142480
+   "count": 452,
+   "bytes": 838869536
   },
   {
    "id": "clothes",
@@ -39,8 +39,8 @@
     "mods/textures/real-brands/ammo"
    ],
    "files": [],
-   "count": 794,
-   "bytes": 363062816
+   "count": 796,
+   "bytes": 363940384
   },
   {
    "id": "names",
@@ -55,7 +55,7 @@
     "scripts/real_brands_vi.luau"
    ],
    "count": 2,
-   "bytes": 121135
+   "bytes": 122369
   }
  ],
  "roots": [

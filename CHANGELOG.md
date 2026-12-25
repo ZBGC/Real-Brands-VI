@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.11.1] - 2026-12-25
+- **8 more cars with 3D badges + 95 bone-table fixes:** Corvette C8 crossed flags and rear `CORVETTE`, Lincoln Navigator compass star and `LINCOLN`, Dodge Stratus shield and `DODGE`, Nissan Skyline GT-R badges and `NISSAN`, Ford Bronco starter truck `FORD` grille and steering wheel oval, Ford Ranchero `FORD` tailgate, Toyota RAV4 front emblem lifted cleanly behind its grille cover, and Honda Civic Type R rear `HONDA` and `CIVIC` lettering. Rebuilt missing cluster bone tables across 95 car files so badges stay attached in motion.
+- **Ford F-250 Super Duty and Honda XL250 badges:** replaced tailgate/fender relief maps on Sandking trucks with `F-250` / `SUPER DUTY` and swapped the Enduro dirt-bike tank emblem to Honda.
+- **DoorDash, Sprite, and Miami Heat billboard truck:** DoorDash scooter delivery boxes and food bags, Sprite truck ads and `OBEY YOUR THIRST` slogan, and Miami Heat #34 billboard truck.
+- **Cleaner Nike sneakers and jerseys:** completely flattened residual Eris relief ridges across all 7 shoe models and shelf display shoes, flattened leftover embossed text on hanging Dolphins football jerseys, and added 12 missing Nike and Miami sports shop prompts (`Miami Heat Jersey`, `Miami Dolphins Jersey`, `Miami Marlins Jersey`, `Nike Heat Merch`, and matching gear).
+
 ## [1.11.0] - 2026-12-24
 - **Men's Nike Dunks and high tops** carry the swoosh on the side now, like the women's pairs.
 - **Car badges in the right light:** 1,498 badge parts on 110 car files reflect the sun from the same side as the rest of the car.
