@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.11.2] - 2026-12-25
+- **16 more vehicle brand badges & decals:** replaced unmodded emblems and plaques with **UPS** (`Go Loco`), **RAM** red-ring circle crest, flattened **Dodge Charger** normal map (removing `BRAVADO BUFFALO` embossing), **Jeep** Gladiator tailgate, **Cadillac** crest, **Toyota**, **Lincoln** (×2), **Pontiac** (×2), **By Chevrolet** interior plaque, **GMC 3500 HD**, **GMC BearCat** SWAT truck, **Suzuki**, **Lamborghini** (`Zorrusso`), and **Ducati Scrambler** tank emblem.
+- **Real gym athletic apparel:** added **Equinox**, **Crunch Fitness**, and **Planet Fitness** gym tees, tanks, and crop top labels alongside the Miami sports gear collection.
+- **Freed native text-label slots & texture cleanup:** shifted overflow clothing labels to VISE's unlimited runtime text table, freeing 55 native `VISE::_SET_TEXT_LABEL` slots for multi-mod load orders, and removed a duplicate Corvette C8 badge `.dgtex` conflict.
+
 ## [1.11.1] - 2026-12-25
 - **8 more cars with 3D badges + 95 bone-table fixes:** Corvette C8 crossed flags and rear `CORVETTE`, Lincoln Navigator compass star and `LINCOLN`, Dodge Stratus shield and `DODGE`, Nissan Skyline GT-R badges and `NISSAN`, Ford Bronco starter truck `FORD` grille and steering wheel oval, Ford Ranchero `FORD` tailgate, Toyota RAV4 front emblem lifted cleanly behind its grille cover, and Honda Civic Type R rear `HONDA` and `CIVIC` lettering. Rebuilt missing cluster bone tables across 95 car files so badges stay attached in motion.
 - **Ford F-250 Super Duty and Honda XL250 badges:** replaced tailgate/fender relief maps on Sandking trucks with `F-250` / `SUPER DUTY` and swapped the Enduro dirt-bike tank emblem to Honda.
