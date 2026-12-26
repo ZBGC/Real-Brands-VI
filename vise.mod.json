@@ -1,0 +1,8 @@
+{
+  "schema": "vise.mod.v1",
+  "id": "real-brands-vi",
+  "name": "Real Brands VI",
+  "version": "1.12.0",
+  "entry": "scripts/real_brands_vi.luau",
+  "load_order": 20
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.12.0] - 2026-12-26
+- **VISE v1.0.0 4,096-Slot Upgrade:** updated installer to configure `text_label_max_overrides = 4096` and `text_label_store_kib = 2048` in `vise.ini`, and expanded `CLOTHES_IN_STORES` from `65` to `400` so every streetwear, sneaker, gym, and sports jersey store label loads cleanly without truncation.
+- **One-folder VISE Manager support:** added schema-valid `vise.mod.json` (`vise.mod.v1`) so standalone users can install via either `Install.bat` or VISE v1.0.0's `packages/` manager.
+
 ## [1.11.2] - 2026-12-25
 - **16 more vehicle brand badges & decals:** replaced unmodded emblems and plaques with **UPS** (`Go Loco`), **RAM** red-ring circle crest, flattened **Dodge Charger** normal map (removing `BRAVADO BUFFALO` embossing), **Jeep** Gladiator tailgate, **Cadillac** crest, **Toyota**, **Lincoln** (×2), **Pontiac** (×2), **By Chevrolet** interior plaque, **GMC 3500 HD**, **GMC BearCat** SWAT truck, **Suzuki**, **Lamborghini** (`Zorrusso`), and **Ducati Scrambler** tank emblem.
 - **Real gym athletic apparel:** added **Equinox**, **Crunch Fitness**, and **Planet Fitness** gym tees, tanks, and crop top labels alongside the Miami sports gear collection.
