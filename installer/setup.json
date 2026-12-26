@@ -1,7 +1,7 @@
 {
  "id": "Real Brands VI",
  "title": "Real Brands VI",
- "version": "1.12.1",
+ "version": "1.13.0",
  "whole": false,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -39,8 +39,8 @@
     "mods/textures/real-brands/ammo"
    ],
    "files": [],
-   "count": 796,
-   "bytes": 363940384
+   "count": 831,
+   "bytes": 379015744
   },
   {
    "id": "names",
@@ -61,6 +61,9 @@
  "roots": [
   "mods/textures/real-brands"
  ],
- "old": [],
+ "old": [
+  "mods/stream/real-brands-shoes/shoessneakers_mr1_050_mid_fh_full.zdd",
+  "mods/stream/real-brands-shoes/shoessneakers_mr1_062_low_fh_full.zdd"
+ ],
  "radio": true
 }

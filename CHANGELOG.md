@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.13.0] - 2026-12-26
+- **Custom Nike Sneakers Overhaul (28 New Textures):** replaced every remaining Eris chevron across Customs RGB tint masks, custom relief maps, custom diffuses, and the 1024px **Air Jordan 1 High Customs PlayStation** store display pedestal (`057` Nike Dunk Low Customs, `050` Air Jordan 1 High Customs, `033` High Top Strap Customs, `031`/`062`, and `059` Nike low runner).
+- **9 VISE v1.0.0 Numeric `0x<hash64>.zdd` Male Sneaker Remaps:** replaced legacy named male sneaker `.zdd`s with VISE v1.0.0 numeric hash remaps (`base`, `+hi`, `+lo`) for `mr1_050_mid`, `mr1_062_low`, and `mr1_059_low`, with automatic cleanup of old named `.zdd`s in `Install.bat`.
+- **Synced Script Headers:** updated header comments and `VERSION` strings to `1.13.0`.
+
 ## [1.12.1] - 2026-12-26
 - **RAM 1500/3500 & Dodge Charger 3D Badge Fixes:** removed overlapping `BISON` grille backing meshes on `bison1800` & `bison3800` (`_hi`/`_mid`) so `RAM` sits cleanly on the grille, and lifted the Dodge Charger (`buffalo`) trunk & front Ramhead crests `+5 mm` in front of the backing plate.
 - **Persistent User Overrides & Installer Car Toggles:** added optional `scripts/lib/user_real_brands_vi.luau` support (never overwritten by updates) plus collapsible **Customize parts** & **Skip vehicle make/model names** checkboxes inside `Install.bat` so players running another car overhaul pack never have to re-delete files on updates.
