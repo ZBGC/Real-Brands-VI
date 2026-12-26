@@ -1,7 +1,7 @@
 {
  "id": "Real Brands VI",
  "title": "Real Brands VI",
- "version": "1.12.0",
+ "version": "1.12.1",
  "whole": false,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -19,7 +19,7 @@
    ],
    "files": [],
    "count": 467,
-   "bytes": 843190304
+   "bytes": 843386912
   },
   {
    "id": "clothes",
@@ -55,7 +55,7 @@
     "scripts/real_brands_vi.luau"
    ],
    "count": 2,
-   "bytes": 122943
+   "bytes": 123472
   }
  ],
  "roots": [

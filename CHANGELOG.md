@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.12.1] - 2026-12-26
+- **RAM 1500/3500 & Dodge Charger 3D Badge Fixes:** removed overlapping `BISON` grille backing meshes on `bison1800` & `bison3800` (`_hi`/`_mid`) so `RAM` sits cleanly on the grille, and lifted the Dodge Charger (`buffalo`) trunk & front Ramhead crests `+5 mm` in front of the backing plate.
+- **Persistent User Overrides & Installer Car Toggles:** added optional `scripts/lib/user_real_brands_vi.luau` support (never overwritten by updates) plus collapsible **Customize parts** & **Skip vehicle make/model names** checkboxes inside `Install.bat` so players running another car overhaul pack never have to re-delete files on updates.
+- **Synced Script Headers:** updated header comments and `VERSION` strings to `1.12.1`.
+
 ## [1.12.0] - 2026-12-26
 - **VISE v1.0.0 4,096-Slot Upgrade:** updated installer to configure `text_label_max_overrides = 4096` and `text_label_store_kib = 2048` in `vise.ini`, and expanded `CLOTHES_IN_STORES` from `65` to `400` so every streetwear, sneaker, gym, and sports jersey store label loads cleanly without truncation.
 - **One-folder VISE Manager support:** added schema-valid `vise.mod.json` (`vise.mod.v1`) so standalone users can install via either `Install.bat` or VISE v1.0.0's `packages/` manager.
