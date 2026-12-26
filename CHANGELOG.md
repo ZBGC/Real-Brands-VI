@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.14.0] - 2026-12-26
+- **Porsche Macan (`astron`) Rear Lettering Fix:** fixed mirrored `PORSCHE` trunk badge on `astron_hi.zft` and `astron_mid.zft` so it reads `P O R S C H E` left-to-right cleanly beneath `Macan`.
+- **Basic Nike Dunk Low & Basic Sneaker Fixes (13 New Textures):**
+  - Replaced the Basic white/black **Nike Dunk Low** diffuse (`62a00ee89d0209f6`) with clean black Nike Swooshes aligned 1:1 with the relief map and `NIKE` insole/tongue/heel tags (eliminating the leftover Eris chevron under the Swoosh normal map).
+  - Updated 2 Custom Dunk Low (`057`) tongue/heel tags (`ERIS` -> `NIKE`), 4 Basic `033` High Top Strap masks, and 6 Basic/Custom `059` Low Runner masks.
+- **Synced Script Headers:** updated header comments, `VERSION` string, and `vise.mod.json` to `1.14.0`.
+
 ## [1.13.0] - 2026-12-26
 - **Custom Nike Sneakers Overhaul (28 New Textures):** replaced every remaining Eris chevron across Customs RGB tint masks, custom relief maps, custom diffuses, and the 1024px **Air Jordan 1 High Customs PlayStation** store display pedestal (`057` Nike Dunk Low Customs, `050` Air Jordan 1 High Customs, `033` High Top Strap Customs, `031`/`062`, and `059` Nike low runner).
 - **9 VISE v1.0.0 Numeric `0x<hash64>.zdd` Male Sneaker Remaps:** replaced legacy named male sneaker `.zdd`s with VISE v1.0.0 numeric hash remaps (`base`, `+hi`, `+lo`) for `mr1_050_mid`, `mr1_062_low`, and `mr1_059_low`, with automatic cleanup of old named `.zdd`s in `Install.bat`.
