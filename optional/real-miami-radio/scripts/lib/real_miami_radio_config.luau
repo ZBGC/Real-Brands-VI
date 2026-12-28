@@ -1,5 +1,5 @@
 --!strict
--- Real Miami Radio v1.0.0 - Station Configuration
+-- Real Miami Radio v1.0.1 - Station Configuration
 -- Toggle any station on/off, adjust playback behavior, or add custom station entries.
 -- Drop your own .wav tracks into scripts\real_miami_radio\stations\<slug>\ and double-click
 -- Sync-Tracks.bat to register them automatically!
@@ -10,6 +10,9 @@ Config.shuffle = true               -- Shuffle user tracks inside each station f
 Config.play_when_in_vehicle = true  -- Automatically play custom tracks when tuned inside a vehicle
 Config.play_station_id_first = true -- Play the station's FM bumper jingle when first tuning in
 Config.poll_interval_sec = 0.25     -- How often to check active vehicle/radio state (seconds)
+
+-- Own pictures on the radio wheel. Off, because the game can crash while it draws them. The stations work without them.
+Config.custom_tiles = false
 
 Config.stations = {
     {

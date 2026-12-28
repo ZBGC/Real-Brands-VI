@@ -31,6 +31,16 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 
 ---
 
+## New in v1.15.1
+
+- **Air Jordan 1 in the shops:** the black and yellow pair on display carries the swoosh and NIKE on the tongue.
+- **Old badges no longer show through:** VAPID behind FORD on the Ranchero, PFISTER behind PORSCHE on the Macan, and rings and plates of the old logos on Toyota and Lexus.
+- **Steering wheels:** 17 cars had a hole behind the logo. It is closed. Four logos that looked crumpled are gone, the cover is plain there.
+- **Jaguar XE SV:** the badge had a hole in the middle and mirrored letters. Both are fixed.
+- **Clothes:** the game's old prints were still pressed into the cloth under 55 of our prints, for example ERIS under NIKE. They are gone, and ten more prints are no longer cut to the shape of the old logo.
+- **Optional radio stations:** their own pictures on the radio wheel are off now, because the game could crash while drawing them. The stations work without them.
+- **The installer** tells you when your VISE is older than 1.1.0, which can leave far buildings black and signs white, and when your launcher also has a Native version, where VISE cannot load signs, badges and pictures yet.
+
 ## New in v1.15.0
 
 - **Randy's phone album:** the 18 car cards show the real cars with their real logos, for example Porsche 718 Cayman, Ferrari SF90 Stradale, Bugatti Divo and Dodge Viper. Idea, card list and texture keys by [retsamekohC](https://github.com/retsamekohC), thank you!

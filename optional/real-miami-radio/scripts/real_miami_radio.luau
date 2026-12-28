@@ -1,11 +1,11 @@
 --!strict
--- Real Miami Radio v1.0.0
+-- Real Miami Radio v1.0.1
 -- Adds 5 iconic real-world Miami radio stations onto GTA VI's native radio wheel
 -- (Power 96, Y100 Miami, 99 JAMZ, El Zol 106.7, Miami Vice 80s FM) with official station tiles
 -- via VISE 0.9.5's vise.gameui.radio.station_add / tile_set + custom drop-in .wav playback!
 -- License: MIT
 
-local VERSION = "1.0.0"
+local VERSION = "1.0.1"
 local TAG = "[RealMiamiRadio] "
 
 local ok_cfg, Config = pcall(require, "real_miami_radio_config")
@@ -138,7 +138,8 @@ local function try_register_stations(): boolean
     for _, st in ipairs(stations_cfg) do
         if type(st) == "table" and st.enabled ~= false and type(st.name) == "string" and #st.name > 0 then
             local pic_key: string? = nil
-            if type(st.tile) == "string" and #st.tile > 0 and type(g.picture_load) == "function" then
+            -- the game can crash while it draws an added picture on the wheel, so they are off unless the config turns them on
+            if (Config :: any).custom_tiles == true and type(st.tile) == "string" and #st.tile > 0 and type(g.picture_load) == "function" then
                 local ok_p, key, _err_p = pcall(g.picture_load, st.tile, "rmr_tile_" .. tostring(st.slug))
                 if ok_p and type(key) == "string" and #key > 0 then
                     pic_key = key
