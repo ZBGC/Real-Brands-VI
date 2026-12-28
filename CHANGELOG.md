@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.15.0] - 2026-12-27
+- **Randy's phone album:** the 18 car cards show the real cars with their real logos, for example Porsche 718 Cayman, Ferrari SF90 Stradale, Bugatti Divo and Dodge Viper. Idea, card list and texture keys by [retsamekohC](https://github.com/retsamekohC), thank you!
+- **Randy's WANTED board:** all 22 names on the whiteboard are the real cars, in his handwriting and in the same places. The names match the ones in the menus and on the map. Also by the plan of [retsamekohC](https://github.com/retsamekohC).
+- **Nike shoes:** the Air Jordan 1 High in the shop display and in red, white and black carries a clean swoosh. The white and black Dunk Low has smooth swooshes and NIKE on the sole, the heel and the insole.
+- **Cars:** EXPLORER instead of MONTAGNE on the hood of the Ford Explorer, also on both extra hoods. The Italdesign Zerouno has its own badge and ITALDESIGN on the back, instead of a Lamborghini shield on top of the old badge, also on the steering wheel and the extra hoods.
+- **190 pictures are sharper.** Red, orange and yellow edges were blocky, most of all from a distance: Coca-Cola, Pepsi, Budweiser, Beck's, Lay's, Campbell's and many more.
+- **The installer** tells you when LARP 0.9 cannot see VISE, and when the launcher is on drive G:, where car badges, signs and shoes cannot load.
+
 ## [1.14.0] - 2026-12-26
 - **Porsche Macan (`astron`) Rear Lettering Fix:** fixed mirrored `PORSCHE` trunk badge on `astron_hi.zft` and `astron_mid.zft` so it reads `P O R S C H E` left-to-right cleanly beneath `Macan`.
 - **Basic Nike Dunk Low & Basic Sneaker Fixes (13 New Textures):**

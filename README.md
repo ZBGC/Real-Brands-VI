@@ -31,9 +31,16 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 
 ---
 
-## New in v1.11.1
+## New in v1.15.0
 
-![New in v1.11.1](docs/whats_new.jpg)
+- **Randy's phone album:** the 18 car cards show the real cars with their real logos, for example Porsche 718 Cayman, Ferrari SF90 Stradale, Bugatti Divo and Dodge Viper. Idea, card list and texture keys by [retsamekohC](https://github.com/retsamekohC), thank you!
+- **Randy's WANTED board:** all 22 names on the whiteboard are the real cars, in his handwriting and in the same places. The names match the ones in the menus and on the map. Also by the plan of [retsamekohC](https://github.com/retsamekohC).
+- **Nike shoes:** the Air Jordan 1 High in the shop display and in red, white and black carries a clean swoosh. The white and black Dunk Low has smooth swooshes and NIKE on the sole, the heel and the insole.
+- **Cars:** EXPLORER instead of MONTAGNE on the hood of the Ford Explorer, also on both extra hoods. The Italdesign Zerouno has its own badge and ITALDESIGN on the back, instead of a Lamborghini shield on top of the old badge, also on the steering wheel and the extra hoods.
+- **190 pictures are sharper.** Red, orange and yellow edges were blocky, most of all from a distance: Coca-Cola, Pepsi, Budweiser, Beck's, Lay's, Campbell's and many more.
+- **The installer** tells you when LARP 0.9 cannot see VISE, and when the launcher is on drive G:, where car badges, signs and shoes cannot load.
+
+## New in v1.11.1
 
 - **8 more cars with 3D badges + 95 bone-table fixes:** Corvette C8 crossed flags and rear `CORVETTE`, Lincoln Navigator compass star and `LINCOLN`, Dodge Stratus shield and `DODGE`, Nissan Skyline GT-R badges and `NISSAN`, Ford Bronco starter truck `FORD` grille and steering wheel oval, Ford Ranchero `FORD` tailgate, Toyota RAV4 front emblem lifted cleanly behind its grille cover, and Honda Civic Type R rear `HONDA` and `CIVIC` lettering. Rebuilt missing cluster bone tables across 95 car files so badges stay attached in motion.
 - **Ford F-250 Super Duty and Honda XL250 badges:** replaced tailgate/fender relief maps on Sandking trucks with `F-250` / `SUPER DUTY` and swapped the Enduro dirt-bike tank emblem to Honda.
@@ -198,5 +205,9 @@ Open `Install.bat` and press **Uninstall**.
 
 ## License
 MIT License for the scripts, see [LICENSE](LICENSE). The car files are edited versions of the game's own files, so parts of them belong to Rockstar Games. Real-world vehicle and firearm trademarks belong to their respective owners; for non-commercial offline single-player immersion only.
+
+## Credits
+
+- **[retsamekohC](https://github.com/retsamekohC)**: the idea, the card list and the texture keys for Randy's phone album and his WANTED board.
 
 portwatch-verify-p3gyi7ztprsy
