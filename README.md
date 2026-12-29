@@ -31,6 +31,12 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 
 ---
 
+## New in v1.16.0
+
+- **Please update VISE to 1.2.1 or newer.** It fixes far buildings that turn black, and it should also help with signs and car badges that stay white. The installer tells you when your version is older.
+- **Car names in Simplified Chinese:** when the game runs in Simplified Chinese, 342 car and motorcycle names are shown in Chinese, for example 丰田 凯美瑞 and 福特 野马. Made by [Coalmeow](https://github.com/Coalmeow), thank you! To keep English names, set `Config.language = "en"` in `scripts/lib/user_real_brands_vi.luau`.
+- **Men's Air Jordan 1 and two more men's pairs:** they use pictures that the game does not expect on them, so they could stay blank or blurry. With VISE 1.2.1 or newer the game is told to load those pictures together with the shoe.
+
 ## New in v1.15.1
 
 - **Air Jordan 1 in the shops:** the black and yellow pair on display carries the swoosh and NIKE on the tongue.
@@ -193,7 +199,7 @@ To try it anyway, run this in the extracted folder: `Install.bat -IncludeRadio`.
 
 ## Requirements
 - GTA VI build **1.0.2.1** (story mode / offline only)
-- **VISE 0.9.5 or newer** (`vise_core.dll`, `plugins\vise-luau.asi`, `plugins\vise-textures.asi`, and `plugins\vise-vfs.asi` for the car badges) on **VODKA**, **larp**, or **VIctory**
+- **VISE 1.2.1 or newer** is best: older versions (0.9.5 and up) run the mod, but car badges can stay white (`vise_core.dll`, `plugins\vise-luau.asi`, `plugins\vise-textures.asi`, and `plugins\vise-vfs.asi` for the car badges) on **VODKA**, **larp**, or **VIctory**
 
 ---
 

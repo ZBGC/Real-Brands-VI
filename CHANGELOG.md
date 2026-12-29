@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.16.0] - 2026-12-29
+- **Please update VISE to 1.2.1 or newer.** It fixes far buildings that turn black, and it should also help with signs and car badges that stay white. The installer tells you when your version is older.
+- **Car names in Simplified Chinese:** when the game runs in Simplified Chinese, 342 car and motorcycle names are shown in Chinese, for example 丰田 凯美瑞 and 福特 野马. Made by [Coalmeow](https://github.com/Coalmeow), thank you! To keep English names, set `Config.language = "en"` in `scripts/lib/user_real_brands_vi.luau`.
+- **Men's Air Jordan 1 and two more men's pairs:** they use pictures that the game does not expect on them, so they could stay blank or blurry. With VISE 1.2.1 or newer the game is told to load those pictures together with the shoe.
+
 ## [1.15.1] - 2026-12-28
 - **Air Jordan 1 in the shops:** the black and yellow pair on display carries the swoosh and NIKE on the tongue.
 - **Old badges no longer show through:** VAPID behind FORD on the Ranchero, PFISTER behind PORSCHE on the Macan, and rings and plates of the old logos on Toyota and Lexus.

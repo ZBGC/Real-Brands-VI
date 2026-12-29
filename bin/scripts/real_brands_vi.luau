@@ -1,11 +1,11 @@
 --!strict
--- Real Brands VI v1.15.1
+-- Real Brands VI v1.16.0
 -- Real vehicle makes and models, full vehicle names on the map, and real firearm names, shown through
 -- VISE's text functions, plus native .dgtex car badges, a Chevrolet gauge cluster, ammo boxes, Miami
 -- sports jerseys and real streetwear and luxury clothing textures.
 -- License: MIT
 
-local VERSION = "1.15.1"
+local VERSION = "1.16.0"
 local TAG = "[RealBrandsVI] "
 
 local ok_cfg, Config = pcall(require, "real_brands_vi_config")
@@ -27,6 +27,8 @@ if ok_user and type(UserCfg) == "table" then
     end
     vise.log(TAG .. "Loaded user overrides from scripts/lib/user_real_brands_vi.luau")
 end
+
+local ok_i18n, I18n = pcall(require, "real_brands_vi_i18n")
 
 local native_hashes: { number } = {}
 local gameui_hashes: { number } = {}
@@ -63,6 +65,18 @@ local CATEGORY_ORDER = {
 
 -- These go to the gameui store first, so the native store keeps room for other mods.
 local GAMEUI_FIRST: { [string]: boolean } = {
+    vehicle_names = true,
+    vehicle_info_names = true,
+}
+
+-- Only vehicle categories are localized. Weapon and clothing tables stay English even when
+-- a make string is shared (for example Taurus is both a Ford model and a firearm brand).
+local VEHICLE_CATEGORIES: { [string]: boolean } = {
+    car_makes = true,
+    car_models_iconic = true,
+    car_models_expanded = true,
+    car_makes_extra = true,
+    car_makes_more = true,
     vehicle_names = true,
     vehicle_info_names = true,
 }
@@ -127,17 +141,29 @@ local function apply_all()
     local compact_hud_only = ((Config :: any).compact_hud_only == true)
     local enabled = (Config :: any).enabled or {}
     local categories = (Config :: any).categories or {}
+    local lang = "en"
+    if ok_i18n and type(I18n) == "table" and type((I18n :: any).detect_language) == "function" then
+        lang = (I18n :: any).detect_language((Config :: any).language)
+    end
     local seen: { [number]: boolean } = {}
     local native_count = 0
     local gameui_count = 0
     local failed_count = 0
     local clothes = 0
+    local localized_count = 0
 
     for _, cat_name in ipairs(CATEGORY_ORDER) do
         local entries = categories[cat_name]
         if should_load_category(cat_name, enabled, compact_hud_only) and type(entries) == "table" then
             for _, item in ipairs(entries) do
-                local new_name = item.name
+                local base_name = item.name
+                local new_name = base_name
+                if type(base_name) == "string" and lang ~= "en" and VEHICLE_CATEGORIES[cat_name] and ok_i18n and type(I18n) == "table" then
+                    new_name = (I18n :: any).translate(base_name, lang)
+                    if new_name ~= base_name then
+                        localized_count += 1
+                    end
+                end
                 local hashes = item.hashes
                 if type(new_name) == "string" and #new_name > 0 and #new_name <= 255 and type(hashes) == "table" then
                     for _, h in ipairs(hashes) do
@@ -179,8 +205,8 @@ local function apply_all()
 
     initialized = true
     local mode_str = compact_hud_only and "compact HUD" or "full"
-    vise.log(string.format("%sv%s (%s mode) loaded: %d brand/model label(s) overridden (%d native, %d gameui, %d failed), %d clothing name(s) follow",
-        TAG, VERSION, mode_str, native_count + gameui_count, native_count, gameui_count, failed_count, #late_items))
+    vise.log(string.format("%sv%s (%s mode, lang=%s, %d localized) loaded: %d brand/model label(s) overridden (%d native, %d gameui, %d failed), %d clothing name(s) follow",
+        TAG, VERSION, mode_str, lang, localized_count, native_count + gameui_count, native_count, gameui_count, failed_count, #late_items))
 end
 
 local function apply_late_items()

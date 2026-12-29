@@ -1,4 +1,4 @@
--- Real Brands VI v1.15.1 - vehicle makes, real car names and firearm names
+-- Real Brands VI v1.16.0 - vehicle makes, real car names and firearm names
 -- Every name is shown through VISE's own text functions, so no game file and no memory is patched.
 --
 -- Two stores are used (sizes are VISE's own limits, shared by every mod you run):
@@ -8,6 +8,7 @@
 
 local Config = {}
 
+Config.language = "auto"         -- "auto" detects GTA VI's active language ("zh" = Simplified Chinese); or force "en" / "zh"
 Config.compact_hud_only = false  -- true = only the short names shown while driving and on the weapon wheel
 
 Config.enabled = {
