@@ -31,6 +31,15 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 
 ---
 
+## New in v1.16.1
+
+- **Car badges no longer flicker:** on the Porsche Macan and a few other cars the letters could flash quickly. Every changed car part now has exactly the size the game expects.
+- **Real badges on four more cars:** Range Rover, Range Rover Sport, Porsche 718 Cayman (Vanessa's car) and Chrysler 300C. The Mercedes G-Class now has the star at the back too, and the Ram trucks are cleaner.
+- **Old names no longer come back from a distance:** nine cars still had the game's letters on their far copy, for example VAPID on Jason's Ranchero.
+- **Air Jordan 1 in custom colors:** the old raised mark now takes the color of the side panel, so only the swoosh stands out.
+- **Installer in Chinese:** the installer window has a language menu now (English and Simplified Chinese). Made by [Coalmeow](https://github.com/Coalmeow), thank you!
+- **Please update VISE to 1.2.2.** It fixes the loading of new models in Tequila Native, so signs and car badges should show up there too.
+
 ## New in v1.16.0
 
 - **Please update VISE to 1.2.1 or newer.** It fixes far buildings that turn black, and it should also help with signs and car badges that stay white. The installer tells you when your version is older.
