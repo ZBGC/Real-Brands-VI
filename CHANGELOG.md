@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.16.2] - 2026-12-31
+- **Car badges:** the stars on the Mercedes S-Class (Schafter S) sit where they belong, front and back, and no longer sink into the body. The Lincoln and Chevrolet badges are placed better as well.
+- **VISE:** please use 1.2.2 or newer.
+
 ## [1.16.1] - 2026-12-30
 - **Car badges no longer flicker:** on the Porsche Macan and a few other cars the letters could flash quickly. Every changed car part now has exactly the size the game expects.
 - **Real badges on four more cars:** Range Rover, Range Rover Sport, Porsche 718 Cayman (Vanessa's car) and Chrysler 300C. The Mercedes G-Class now has the star at the back too, and the Ram trucks are cleaner.

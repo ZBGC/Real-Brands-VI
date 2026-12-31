@@ -1,7 +1,7 @@
 {
  "id": "Real Brands VI",
  "title": "Real Brands VI",
- "version": "1.16.1",
+ "version": "1.16.2",
  "whole": false,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -19,7 +19,7 @@
    ],
    "files": [],
    "count": 497,
-   "bytes": 962218080
+   "bytes": 962283616
   },
   {
    "id": "clothes",

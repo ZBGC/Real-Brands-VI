@@ -31,6 +31,11 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 
 ---
 
+## New in v1.16.2
+
+- **Car badges:** the stars on the Mercedes S-Class (Schafter S) sit where they belong, front and back, and no longer sink into the body. The Lincoln and Chevrolet badges are placed better as well.
+- **VISE:** please use 1.2.2 or newer.
+
 ## New in v1.16.1
 
 - **Car badges no longer flicker:** on the Porsche Macan and a few other cars the letters could flash quickly. Every changed car part now has exactly the size the game expects.
