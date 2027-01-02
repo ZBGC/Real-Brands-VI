@@ -31,6 +31,12 @@ Traditional memory-scanning `.asi` brand mods overwrite the game's localized tex
 
 ---
 
+## New in v1.16.3
+
+- **Ranchero:** the FORD letters on the tailgate were far too large and shiny. They are as small as the game's own letters now.
+- **Products from a distance:** Bacardi, Dr Pepper, Fanta, Goya, Cheez-It and Hershey's keep their real name when you step back.
+- **VISE:** please use 1.2.2 or newer. 1.3.0 works as well, and it is the one you need for CNF 2.0.
+
 ## New in v1.16.2
 
 - **Car badges:** the stars on the Mercedes S-Class (Schafter S) sit where they belong, front and back, and no longer sink into the body. The Lincoln and Chevrolet badges are placed better as well.

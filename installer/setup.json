@@ -1,7 +1,7 @@
 {
  "id": "Real Brands VI",
  "title": "Real Brands VI",
- "version": "1.16.2",
+ "version": "1.16.3",
  "whole": false,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -39,8 +39,8 @@
     "mods/textures/real-brands/ammo"
    ],
    "files": [],
-   "count": 923,
-   "bytes": 477224425
+   "count": 933,
+   "bytes": 480629225
   },
   {
    "id": "names",
